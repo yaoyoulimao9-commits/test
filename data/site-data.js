@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-11-28T23:59:11.917Z",
+  "generatedAt": "2026-11-29T07:14:14.954Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Barça 43-33 BM Nava: Another win at the Palau",
       "description": "Carlos Ortega's team take win number 11 in the Asobal League",
       "category": "Handball",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4615930/barca-43-33-bm-nava-another-win-at-the-palau",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Barça Atlètic 2-1 Terrassa: Important home win",
       "description": "Two second half goals enough to Belletti's side all three points",
       "category": "Barça Atlètic",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4615895/barca-atletic-2-1-terrassa-important-home-win",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "New faces in squad",
       "description": "Lamine Yamal, Rodrigo and Christensen return but no Balde and Marc Bernal",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "CAT celebrates second birthday with a surprise party",
       "description": "The blaugrana mascot celebrated the occasion at the Boulevard at Spotify Camp Nou",
       "category": "Club",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/club/news/4615832/cat-celebrates-second-birthday-with-a-surprise-party",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Manzanares 2-7 Barça: Big win ahead of European game",
       "description": "The blaugranes take victory in the league to keep pressure on the leaders",
       "category": "Futsal",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4615835/manzanares-2-7-barca-big-win-ahead-of-european-game",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Christensen back with the group",
       "description": "Hansi Flick and his players finalise details on the eve of the Riazor fixture",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4615834/christensen-back-with-group-ahead-of-depor-trip",
@@ -6423,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Hansi Flick: 'We have a quality team'",
       "description": "FC Barcelona manager shares his views ahead of the game with Deportivo",
       "category": "First Team",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4615837/hansi-flick-we-have-a-quality-team",
@@ -6435,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Three familiar faces at the Riazor stadium",
       "description": "Three players with a blaugrana past are members of the Deportivo de A Coruña squad",
       "category": "First Team",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 22 hrs ago",
       "publishedDate": "2026-11-28",
       "dateLabel": "November 28",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4615103/three-familiar-faces-at-the-riazor-stadium",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4615012.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-11-28T23:59:11.917Z",
+  "newsUpdatedAt": "2026-11-29T07:14:14.954Z",
   "archive": {}
 };
