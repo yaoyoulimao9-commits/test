@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-11-29T22:52:59.794Z",
+  "generatedAt": "2026-11-30T04:09:45.834Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Saturday sees two live games on Barça Play",
       "description": "Barça Atlètic's match and the Barça U19A side's fixture can be seen live on the Club's official channel as well as coverage of the the blaugranes' game against Celta Vigo",
       "category": "Club",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4616307/saturday-sees-two-live-games-on-barca-play",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Depor 1-5 Barça: Five goals and five points clear",
       "description": "Raphinha scores a second-half hat-trick as the blaugranes take full advantage of Real Madrid's defeat with a resounding victory at Riazor",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-1-5-fc-barcelona-five-goals-and-five-points-clear",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Two new records for Lamine",
       "description": "Following his goal against Deportivo, the Barça winger records two more achievements",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4611873/lamine-yamal-takes-his-place-in-history",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Barça 3-1 CH Lloret: Victory to boost league campaign",
       "description": "Ricard Ares' team record an important win in the league after a good week in Europe",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4616159/barca-3-1-ch-lloret-victory-to-boost-league-campaign",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "PREVIEW | Barça v Depor",
       "description": "Blaugranes return to Riazor for the first time in eight years as they look to celebrate the club's 127th anniversary with another win",
       "category": "First Team",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4615414/preview-fc-barcelona-v-deportivo",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça launches a new tradition with the 127th anniversary poster",
       "description": "The Club aims to turn the commemorative poster for each anniversary into an annual event, featuring a different artist each year and a work that will contribute to building the institution’s visual and historical heritage. The initiative, driven by the Brand area (Barça Identity), aims to strengthen the bond between Barça fans, art and culture",
       "category": "Club",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4615848/fc-barcelona-launches-a-new-tradition-with-the-127th-anniversary-poster-created-by-grangel-studio",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4615404.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-11-29T22:52:59.794Z",
+  "newsUpdatedAt": "2026-11-30T04:09:45.834Z",
   "archive": {}
 };
