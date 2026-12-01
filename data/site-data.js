@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-11-30T16:08:53.341Z",
+  "generatedAt": "2026-12-01T07:15:50.579Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "When and where to watch Barça v Atlético",
       "description": "International viewing guide to the top-of-the-table clash",
       "category": "First Team",
-      "relativeTime": "Published date 1 hr ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-11-30",
       "dateLabel": "November 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4616677/when-and-where-to-watch-fc-barcelona-v-atletico-madrid",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Press box at Spotify Camp Nou to be called 'Tribuna Puyal'",
       "description": "Joaquim Maria Puyal's name to be given to the press box at Spotify Camp Nou in light of his contribution to sports journalism, his commitment to the Catalan language and his way of understanding and commentating on football",
       "category": "Club",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-11-30",
       "dateLabel": "November 30",
       "source": "https://www.fcbarcelona.com/en/club/news/4616717/press-box-at-spotify-camp-nou-to-be-called-tribuna-puyal",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Recovery and focus on Atlético",
       "description": "The blaugranes complete another training session following the win over Deportivo with Balde taking part in some of the session with the squad",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-11-30",
       "dateLabel": "November 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Raphinha closing in on 100",
       "description": "After his hat-trick at Riazor, Brazilian enters club's all-time top top 25 goalscorers, moving ahead of Ronaldinho",
       "category": "First Team",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-11-30",
       "dateLabel": "November 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4616660/raphinha-on-the-verge-of-100-goals-for-fc-barcelona",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "2026 APAC Cup comes to an end",
       "description": "Barça Academy competition in Asia took place in Bangkok, Thailand, the fifth edition of the event",
       "category": "",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-11-30",
       "dateLabel": "November 30",
       "source": "https://www.fcbarcelona.com/en/news/4616623/2026-apac-cup-comes-to-an-end",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Saturday sees two live games on Barça Play",
       "description": "Barça Atlètic's match and the Barça U19A side's fixture can be seen live on the Club's official channel as well as coverage of the the blaugranes' game against Celta Vigo",
       "category": "Club",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 29 Nov 26",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4616307/saturday-sees-two-live-games-on-barca-play",
@@ -6423,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Depor 1-5 Barça: Five goals and five points clear",
       "description": "Raphinha scores a second-half hat-trick as the blaugranes take full advantage of Real Madrid's defeat with a resounding victory at Riazor",
       "category": "First Team",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 29 Nov 26",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-1-5-fc-barcelona-five-goals-and-five-points-clear",
@@ -6435,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Two new records for Lamine",
       "description": "Following his goal against Deportivo, the Barça winger records two more achievements",
       "category": "First Team",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 29 Nov 26",
       "publishedDate": "2026-11-29",
       "dateLabel": "November 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4611873/lamine-yamal-takes-his-place-in-history",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4615837.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-11-30T16:08:53.341Z",
+  "newsUpdatedAt": "2026-12-01T07:15:50.579Z",
   "archive": {}
 };
