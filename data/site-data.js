@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-04T14:41:58.766Z",
+  "generatedAt": "2026-12-04T22:27:32.100Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4618876",
+      "title": "Barça will compete in VCT for the first time ever",
+      "description": "Barça eSports is crowned champion of the Qualifier and will play the VCT EMEA Kickoff",
+      "category": "Club",
+      "relativeTime": "Published date 8 hrs ago",
+      "publishedDate": "2026-12-04",
+      "dateLabel": "December 04",
+      "source": "https://www.fcbarcelona.com/en/club/news/4618876/barca-will-compete-in-vct-for-the-first-time-ever",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/04/c6da514e-6d6a-4601-86cd-1a44854be548/SLEN8102910__0154.jpg",
+      "localImage": "assets/news/4618876.jpg"
+    },
+    {
       "id": "4618790",
       "title": "Ready for another test in La Liga",
       "description": "The blaugranes carry out their final session ahead of Barça v Celta on Saturday at Spotify Camp Nou",
       "category": "First Team",
-      "relativeTime": "Published date 1 hr ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618790/ready-for-another-test-in-la-liga",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Flick: 'I trust the team'",
       "description": "Speaking ahead of Barça's clash with Celta, the first game without Lamine Yamal, the blaugrana coach expresses confidence in his team's ability to cope",
       "category": "First Team",
-      "relativeTime": "Published date 1 hr ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team",
@@ -6372,13 +6384,13 @@ window.BARCA_DATA = {
     },
     {
       "id": "4618769",
-      "title": "FC Barcelona to face Real Zaragoza in the last 32",
+      "title": "Zaragoza in Copa del Rey",
       "description": "Barça will start their 2026/27 Copa del Rey campaign with a one off tie away from home",
       "category": "First Team",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618769/zaragoza-in-copa-del-rey",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/04/06b2f7cb-395e-48dc-9280-3b7cb93fd343/web.png",
       "localImage": "assets/news/4618769.png"
     },
@@ -6387,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "When and where to watch Barça v Celta",
       "description": "International viewing guide to this weekend's fixture at Spotify Camp Nou",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618516/when-and-where-to-watch-fc-barcelona-v-rc-celta-de-vigo",
@@ -6399,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Saturday sees two live games on Barça Play",
       "description": "Barça Atlètic's match and the Barça U19A side's fixture can be seen live on the Club's official channel as well as coverage of the the blaugranes' game against Celta Vigo",
       "category": "Club",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/club/news/4616307/saturday-sees-two-live-games-on-barca-play",
@@ -6411,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Real Madrid 89-77 Barça: EuroLeague Clásico defeat",
       "description": "Loss at the Movistar Arena in the first clash of the season between the fierce rivals",
       "category": "Basketball",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-03",
       "dateLabel": "December 03",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4618525/real-madrid-89-77-barca-clasico-defeat-in-the-euroleague",
@@ -6423,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Possible opponents in the cup",
       "description": "Three Second Federation sides, the most likely opponents, and eight First Federation teams are potential candidates to face Barça in their opening Copa del Rey tie",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 03 Dec 26",
       "publishedDate": "2026-12-03",
       "dateLabel": "December 03",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618531/fc-barcelonas-possible-opponents-in-the-last-32-of-the-cup",
@@ -6435,7 +6447,7 @@ window.BARCA_DATA = {
       "title": "Sporting 32-33 Barça: Giant step",
       "description": "Barça hold firm in the closing stages to claim a huge win that consolidates their position in the top two of their Champions League group",
       "category": "Handball",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 03 Dec 26",
       "publishedDate": "2026-12-03",
       "dateLabel": "December 03",
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4618523/sporting-cp-32-33-barca-giant-step",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4617827/cp-calafell-3-3-barca-denied-at-the-end",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/5d2e59da-9cb1-435e-86b4-b577c97f8c7b/WhatsApp-Image-2026-12-02-at-21.11.50.jpeg",
       "localImage": "assets/news/4617827.jpg"
-    },
-    {
-      "id": "4617336",
-      "title": "The squad for the Atlético Madrid match",
-      "description": "Hansi Flick names his squad for the game on Wednesday at the Spotify Camp Nou",
-      "category": "First Team",
-      "relativeTime": "Published date 02 Dec 26",
-      "publishedDate": "2026-12-02",
-      "dateLabel": "December 02",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/01/b27d17b5-8010-463d-bc51-b3d0d14d116b/WhatsApp-Image-2026-12-01-at-12.50.46-2-.jpeg",
-      "localImage": "assets/news/4617336.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-04T14:41:58.766Z",
+  "newsUpdatedAt": "2026-12-04T22:27:32.100Z",
   "archive": {}
 };
