@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-05T03:48:27.917Z",
+  "generatedAt": "2026-12-05T13:14:33.589Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,35 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4618794",
+      "title": "The squad to face Celta",
+      "description": "Hansi Flick has named a 22-man squad as Barça look to claim all three points against the Galician side",
+      "category": "First Team",
+      "relativeTime": "Published date 50 Mins ago",
+      "publishedDate": "2026-12-05",
+      "dateLabel": "December 05",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/04/cc90787d-3660-48df-8ebd-0ed2438758ee/WhatsApp-Image-2026-12-04-at-13.58.17.jpeg",
+      "localImage": "assets/news/4618794.jpg"
+    },
+    {
+      "id": "4618752",
+      "title": "PREVIEW | FC Barcelona v Celta Vigo",
+      "description": "Spotify Camp Nou is the venue as the Catalans look to maintain their extraordinary run of form",
+      "category": "First Team",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-05",
+      "dateLabel": "December 05",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618752/preview-fc-barcelona-v-celta-vigo",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/05/79f21868-6840-49a0-a442-473eca4e3744/WEB-CELTA-MD2.png",
+      "localImage": "assets/news/4618752.png"
+    },
+    {
       "id": "4619064",
       "title": "Barça 7–1 MNK Olmissum: Through to the quarter finals",
       "description": "The blaugranes see off the Croatians in the second leg of the of their tie to book a meeting with Minerva in the next round",
       "category": "Futsal",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4619064/barca-71-mnk-olmissum-through-to-the-quarter-finals",
@@ -6363,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Barça will compete in VCT for the first time ever",
       "description": "Barça eSports is crowned champion of the Qualifier and will play the VCT EMEA Kickoff",
       "category": "Club",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/club/news/4618876/barca-will-compete-in-vct-for-the-first-time-ever",
@@ -6375,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Ready for another test in La Liga",
       "description": "The blaugranes carry out their final session ahead of Barça v Celta on Saturday at Spotify Camp Nou",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618790/ready-for-another-test-in-la-liga",
@@ -6387,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Flick: 'I trust the team'",
       "description": "Speaking ahead of Barça's clash with Celta, the first game without Lamine Yamal, the blaugrana coach expresses confidence in his team's ability to cope",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team",
@@ -6399,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Zaragoza in Copa del Rey",
       "description": "Barça will start their 2026/27 Copa del Rey campaign with a one off tie away from home",
       "category": "First Team",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32",
@@ -6411,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "When and where to watch Barça v Celta",
       "description": "International viewing guide to this weekend's fixture at Spotify Camp Nou",
       "category": "First Team",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618516/when-and-where-to-watch-fc-barcelona-v-rc-celta-de-vigo",
@@ -6423,7 +6447,7 @@ window.BARCA_DATA = {
       "title": "Saturday sees two live games on Barça Play",
       "description": "Barça Atlètic's match and the Barça U19A side's fixture can be seen live on the Club's official channel as well as coverage of the the blaugranes' game against Celta Vigo",
       "category": "Club",
-      "relativeTime": "Published date 19 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/club/news/4616307/saturday-sees-two-live-games-on-barca-play",
@@ -6537,32 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4617962/hansi-flick-what-the-team-is-doing-is-incredible",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/ce179927-0cf3-47ec-a161-02b5e46ba269/_MGA2316.jpg",
       "localImage": "assets/news/4617962.jpg"
-    },
-    {
-      "id": "4617833",
-      "title": "Barça 2-1 Atlético Madrid: Lead extended!",
-      "description": "A Raphinha penalty and a Lamine Yamal strike take the blaugranes eight points above Atlético in third place",
-      "category": "First Team",
-      "relativeTime": "Published date 02 Dec 26",
-      "publishedDate": "2026-12-02",
-      "dateLabel": "December 02",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4617833/fc-barcelona-2-1-atletico-madrid-lead-extended",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/06a9f75a-d7fb-4f33-b22f-851968093e20/_MGA8829.jpg",
-      "localImage": "assets/news/4617833.jpg"
-    },
-    {
-      "id": "4617686",
-      "title": "Jules Kounde, 200 games for Barça",
-      "description": "The French defender reaches his double century with his appearance against Atlético Madrid",
-      "category": "First Team",
-      "relativeTime": "Published date 02 Dec 26",
-      "publishedDate": "2026-12-02",
-      "dateLabel": "December 02",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4617686/jules-kounde-200-games-for-fc-barcelona",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/2f3ff6d7-b121-4e9c-8099-bcba26fe38aa/_MGA2642.jpg",
-      "localImage": "assets/news/4617686.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-05T03:48:27.917Z",
+  "newsUpdatedAt": "2026-12-05T13:14:33.589Z",
   "archive": {}
 };
