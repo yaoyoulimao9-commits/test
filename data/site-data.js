@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-05T13:14:33.589Z",
+  "generatedAt": "2026-12-05T21:28:49.549Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,47 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4619375",
+      "title": "Pre-game full of diversity and solidarity",
+      "description": "Celta fixture featured a special build-up with awards and initiatives promoting social commitment",
+      "category": "Club",
+      "relativeTime": "Published date 52 Mins ago",
+      "publishedDate": "2026-12-05",
+      "dateLabel": "December 05",
+      "source": "https://www.fcbarcelona.com/en/club/news/4619375/pre-game-full-of-diversity-and-solidarity",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/05/42b3b106-45a0-46c3-a73c-088c34bc9a31/_MGA3483.jpg",
+      "localImage": "assets/news/4619375.jpg"
+    },
+    {
+      "id": "4619392",
+      "title": "Barça 40-25 Valladolid: Win to round off fine week",
+      "description": "Third-placed side overcome after a closely contested opening spell, adapting their game to take control",
+      "category": "Handball",
+      "relativeTime": "Published date 2 hrs ago",
+      "publishedDate": "2026-12-05",
+      "dateLabel": "December 05",
+      "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4619392/barca-40-25-atletico-valladolid-win-to-round-off-fine-week",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/05/48d4eea3-7316-4732-9d8e-20e76e7b3167/2026-12-05_FCBHANDBOLvsVALLADOLID_102.jpg",
+      "localImage": "assets/news/4619392.jpg"
+    },
+    {
+      "id": "4619357",
+      "title": "Derrota a Saragossa (2-1)",
+      "description": "Reserves concede two goals from corners in defeat at La Almozara",
+      "category": "Barça Atlètic",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-05",
+      "dateLabel": "December 05",
+      "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4619357/cd-ebro-2-1-barca-atletic-defeat-in-zaragoza",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/05/ff110f57-cf96-457e-9c3c-26772d5d2dbc/WhatsApp-Image-2026-12-05-at-17.38.35-1-.jpeg",
+      "localImage": "assets/news/4619357.jpg"
+    },
+    {
       "id": "4618794",
       "title": "The squad to face Celta",
       "description": "Hansi Flick has named a 22-man squad as Barça look to claim all three points against the Galician side",
       "category": "First Team",
-      "relativeTime": "Published date 50 Mins ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta",
@@ -6360,10 +6396,10 @@ window.BARCA_DATA = {
     },
     {
       "id": "4618752",
-      "title": "PREVIEW | FC Barcelona v Celta Vigo",
+      "title": "PREVIEW | Barça v Celta Vigo",
       "description": "Spotify Camp Nou is the venue as the Catalans look to maintain their extraordinary run of form",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618752/preview-fc-barcelona-v-celta-vigo",
@@ -6375,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça 7–1 MNK Olmissum: Through to the quarter finals",
       "description": "The blaugranes see off the Croatians in the second leg of the of their tie to book a meeting with Minerva in the next round",
       "category": "Futsal",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4619064/barca-71-mnk-olmissum-through-to-the-quarter-finals",
@@ -6387,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Barça will compete in VCT for the first time ever",
       "description": "Barça eSports is crowned champion of the Qualifier and will play the VCT EMEA Kickoff",
       "category": "Club",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 04 Dec 26",
       "publishedDate": "2026-12-04",
       "dateLabel": "December 04",
       "source": "https://www.fcbarcelona.com/en/club/news/4618876/barca-will-compete-in-vct-for-the-first-time-ever",
@@ -6525,44 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618256/lamine-yamal-and-raphinha-a-deadly-duo",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/03/5e3c77ac-4856-4177-acfd-2ae80f4fcbd4/_MGA2469.jpg",
       "localImage": "assets/news/4618256.jpg"
-    },
-    {
-      "id": "4617734",
-      "title": "All set for the eighth edition of the BACLA",
-      "description": "The Fields – Punta Cana will host the event from 10-13 December",
-      "category": "",
-      "relativeTime": "Published date 03 Dec 26",
-      "publishedDate": "2026-12-03",
-      "dateLabel": "December 03",
-      "source": "https://www.fcbarcelona.com/en/news/4617734/all-set-for-the-eighth-edition-of-the-bacla",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/c8edc09d-7d0f-4b80-94d7-0aa7f398f3d9/_6M24033.JPG",
-      "localImage": "assets/news/4617734.jpg"
-    },
-    {
-      "id": "4618239",
-      "title": "Record-setting league start",
-      "description": "With 14 wins from the first 15 league gameweeks, FC Barcelona reach a milestone only achieved once before in the history of the Club",
-      "category": "First Team",
-      "relativeTime": "Published date 03 Dec 26",
-      "publishedDate": "2026-12-03",
-      "dateLabel": "December 03",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618239/record-setting-league-start",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/03/4f2f47f5-6f3d-471e-8da1-4fa48ac2f08f/DAG-035-_M1A5884.JPG",
-      "localImage": "assets/news/4618239.jpg"
-    },
-    {
-      "id": "4617962",
-      "title": "Hansi Flick: 'What the team is doing is incredible'",
-      "description": "The Barça coach proud of his team's win against Atlético, gives an update on Lamine Yamal",
-      "category": "First Team",
-      "relativeTime": "Published date 02 Dec 26",
-      "publishedDate": "2026-12-02",
-      "dateLabel": "December 02",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4617962/hansi-flick-what-the-team-is-doing-is-incredible",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/ce179927-0cf3-47ec-a161-02b5e46ba269/_MGA2316.jpg",
-      "localImage": "assets/news/4617962.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-05T13:14:33.589Z",
+  "newsUpdatedAt": "2026-12-05T21:28:49.549Z",
   "archive": {}
 };
