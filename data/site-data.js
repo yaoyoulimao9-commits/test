@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-06T02:43:38.702Z",
+  "generatedAt": "2026-12-06T11:44:53.485Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4619651",
+      "title": "Gavi always gives",
+      "description": "Andalusian puts in a great performance and scores a superb goal against Celta de Vigo at the Spotify Camp Nou",
+      "category": "First Team",
+      "relativeTime": "Published date 1 hr ago",
+      "publishedDate": "2026-12-06",
+      "dateLabel": "December 06",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4619651/gavi-always-gives",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/06/23d880ec-6d67-4d2c-b1ae-2b1c059c5308/DAG-028-_M1A1949.JPG",
+      "localImage": "assets/news/4619651.jpg"
+    },
+    {
       "id": "4617812",
       "title": "Week packed with live football on Barça Play",
       "description": "Barça fans can enjoy a host of live broadcasts from 7 to 13 December, featuring the Champions League, Barça Atlètic and youth football",
       "category": "Club",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/club/news/4617812/week-packed-with-live-football-on-barca-play",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Barça 4-1 Celta: Relentless leaders",
       "description": "Gavi, Anthony Gordon and a Raphinha brace keep the blaugranes flying high at the top of La Liga, piling the pressure on their closest pursuers",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4619417/fc-barcelona-4-1-celta-vigo-relentless-leaders",
@@ -6375,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Raphinha reaches 100 goals",
       "description": "The Brazilian reaches his century in just 196 appearances in his best ever goalscoring season",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4619471/raphinha-reaches-100-goals-for-barca",
@@ -6387,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Pre-game full of diversity and solidarity",
       "description": "Celta fixture featured a special build-up with awards and initiatives promoting social commitment",
       "category": "Club",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/club/news/4619375/pre-game-full-of-diversity-and-solidarity",
@@ -6399,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça 40-25 Valladolid: Win to round off fine week",
       "description": "Third-placed side overcome after a closely contested opening spell, adapting their game to take control",
       "category": "Handball",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4619392/barca-40-25-atletico-valladolid-win-to-round-off-fine-week",
@@ -6408,10 +6420,10 @@ window.BARCA_DATA = {
     },
     {
       "id": "4619357",
-      "title": "Derrota a Saragossa (2-1)",
+      "title": "Defeat in Zaragoza (2-1)",
       "description": "Reserves concede two goals from corners in defeat at La Almozara",
       "category": "Barça Atlètic",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4619357/cd-ebro-2-1-barca-atletic-defeat-in-zaragoza",
@@ -6423,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "The squad to face Celta",
       "description": "Hansi Flick has named a 22-man squad as Barça look to claim all three points against the Galician side",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta",
@@ -6435,7 +6447,7 @@ window.BARCA_DATA = {
       "title": "PREVIEW | Barça v Celta Vigo",
       "description": "Spotify Camp Nou is the venue as the Catalans look to maintain their extraordinary run of form",
       "category": "First Team",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 05 Dec 26",
       "publishedDate": "2026-12-05",
       "dateLabel": "December 05",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618752/preview-fc-barcelona-v-celta-vigo",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4618531/fc-barcelonas-possible-opponents-in-the-last-32-of-the-cup",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/03/03b3850d-6ab4-46fe-bba9-5f07553c90dd/DAG-017-_M1A5088.JPG",
       "localImage": "assets/news/4618531.jpg"
-    },
-    {
-      "id": "4618523",
-      "title": "Sporting 32-33 Barça: Giant step",
-      "description": "Barça hold firm in the closing stages to claim a huge win that consolidates their position in the top two of their Champions League group",
-      "category": "Handball",
-      "relativeTime": "Published date 03 Dec 26",
-      "publishedDate": "2026-12-03",
-      "dateLabel": "December 03",
-      "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4618523/sporting-cp-32-33-barca-giant-step",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/03/d69af94a-2034-4b1a-8669-65870fddc89a/WhatsApp-Image-2026-12-03-at-21.33.11.jpeg",
-      "localImage": "assets/news/4618523.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-06T02:43:38.702Z",
+  "newsUpdatedAt": "2026-12-06T11:44:53.485Z",
   "archive": {}
 };
