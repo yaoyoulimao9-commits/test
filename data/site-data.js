@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-11T21:54:15.697Z",
+  "generatedAt": "2026-12-12T11:49:49.733Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,35 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4621778",
+      "title": "PREVIEW | Málaga v Barça",
+      "description": "The blaugranes travel to La Rosaleda for the first time in almost a decade to defend their lead at the top of the table",
+      "category": "First Team",
+      "relativeTime": "Published date 2 hrs ago",
+      "publishedDate": "2026-12-12",
+      "dateLabel": "December 12",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4621778/preview-malaga-v-fc-barcelona",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/11/c0d35d57-406c-4dbb-9f2e-953050349ea8/WhatsApp-Image-2026-12-11-at-19.27.37.jpeg",
+      "localImage": "assets/news/4621778.jpg"
+    },
+    {
+      "id": "4622537",
+      "title": "Partizan Belgrade 83-76 Barça: Defeat in Serbia",
+      "description": "The blaugranes lose in the 16th round of matches in the Euroleague following a disappointing second half display",
+      "category": "Basketball",
+      "relativeTime": "Published date 13 hrs ago",
+      "publishedDate": "2026-12-11",
+      "dateLabel": "December 11",
+      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4622537/partizan-belgrade-83-76-barca-defeat-in-serbia",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/11/f7d20a04-36ed-4862-9b92-6f472bd99c2b/PARTIZAN-BARCELONA_18_wqzNHv5T_20261211092948.JPG.jpeg",
+      "localImage": "assets/news/4622537.jpg"
+    },
+    {
       "id": "4622184",
       "title": "22 man squad for trip to Málaga",
       "description": "The blaugranes travel to the Costa del Sol for the first time since 2018 to take on the Andalusian club",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-12-11",
       "dateLabel": "December 11",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4622184/22-man-squad-for-trip-to-malaga",
@@ -6363,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "'We want to keep our lead'",
       "description": "The German coach restates his love for working at Barça and 'coaching this team so full of talent'",
       "category": "First Team",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-11",
       "dateLabel": "December 11",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4622351/hansi-flick-we-want-to-keep-our-eight-point-lead",
@@ -6375,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Barça U19s to face Maccabi Tel-Aviv in Youth League round of 32",
       "description": "Blaugranes to play a one leg game against the Israeli side in Győr (Hungary) on 2 or 3 February",
       "category": "Barça Youth",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-11",
       "dateLabel": "December 11",
       "source": "https://www.fcbarcelona.com/en/football/barca-academy/news/4622308/barca-u19s-to-face-maccabi-tel-aviv-in-the-uefa-youth-league-round-of-32",
@@ -6387,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Final session before trip to Malaga",
       "description": "Blaugranes back in for training to prepare for the match at the La Rosaleda stadium",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-11",
       "dateLabel": "December 11",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4622270/final-session-before-trip-to-malaga",
@@ -6399,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Tokameite: From Qualifying for Worlds to Joining Barça eSports",
       "description": "After becoming European champion and qualifying for the World Championship, Tokameite joins Barça eSports with the aim of continuing to win titles.",
       "category": "Club",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 11 Dec 26",
       "publishedDate": "2026-12-11",
       "dateLabel": "December 11",
       "source": "https://www.fcbarcelona.com/en/club/news/4622253/tokameite-from-qualifying-for-worlds-to-joining-barca-esports",
@@ -6537,32 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/club/news/4621205/joan-laporta-we-are-making-a-commitment-to-society-and-to-children",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/09/3c19ef9a-d190-4c8b-99f4-ef1110683e1f/EA027802.jpg",
       "localImage": "assets/news/4621205.jpg"
-    },
-    {
-      "id": "4621074",
-      "title": "Recovery session in high spirits",
-      "description": "The day after a magnificent Champions League victory, the Barça players trained at the Ciutat Esportiva",
-      "category": "First Team",
-      "relativeTime": "Published date 09 Dec 26",
-      "publishedDate": "2026-12-09",
-      "dateLabel": "December 09",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4621074/recovery-session-in-high-spirits-after-victory",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg",
-      "localImage": "assets/news/4621074.jpg"
-    },
-    {
-      "id": "4621073",
-      "title": "Devilasxa renews as a blaugrana for another season",
-      "description": "After a great year individually, devilasxa will continue in Barça eSports for another season",
-      "category": "Club",
-      "relativeTime": "Published date 09 Dec 26",
-      "publishedDate": "2026-12-09",
-      "dateLabel": "December 09",
-      "source": "https://www.fcbarcelona.com/en/club/news/4621073/devilasxa-renews-as-a-blaugrana-for-another-season",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/09/c66e3241-c20d-4dbb-87ac-fcdf7b73bc0f/BAR07713.jpg",
-      "localImage": "assets/news/4621073.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-11T21:54:15.697Z",
+  "newsUpdatedAt": "2026-12-12T11:49:49.733Z",
   "archive": {}
 };
