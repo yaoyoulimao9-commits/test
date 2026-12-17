@@ -1,13 +1,25 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-16T22:19:53.228Z",
+  "updatedAt": "2026-12-17T02:46:43.512Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4624943",
+      "title": "CP Voltregà Movento Stern 1-5 Barça: Another big win",
+      "description": "Keeper Arnau Martínez's stellar performance allowed the blaugranes to pick up three more points in the league / PHOTO: Marina Arisa",
+      "category": "Roller Hockey",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-16",
+      "dateLabel": "December 16",
+      "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4624943/cp-voltrega-movento-stern-1-5-barca-another-big-win",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/5c0b58eb-2585-4fdb-96ee-5886b4c1edc4/WhatsApp-Image-2026-12-16-at-22.04.46.jpg",
+      "localImage": "assets/news/4624943.jpg"
+    },
     {
       "id": "4624936",
       "title": "Kosner Baskonia 78-72 Barça: Defeat in Vitoria",
       "description": "The blaugranes suffer another loss in the Euroleague after a third quarter to forget",
       "category": "Basketball",
-      "relativeTime": "Published date 39 Mins ago",
+      "relativeTime": "Published date 5 hrs ago",
       "publishedDate": "2026-12-16",
       "dateLabel": "December 16",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4624936/kosner-baskonia-78-72-barca-defeat-in-vitoria",
@@ -15,11 +27,23 @@ window.BARCA_NEWS = {
       "localImage": "assets/news/4624936.jpg"
     },
     {
+      "id": "4624944",
+      "title": "Tough night in Munich (4-2)",
+      "description": "Blaugranes lose the final match of the UWCL league phase, albeit they have already qualified for the quarterfinals",
+      "category": "Women",
+      "relativeTime": "Published date 6 hrs ago",
+      "publishedDate": "2026-12-16",
+      "dateLabel": "December 16",
+      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/06ad8ec2-6247-4f22-8922-68450ef3dfc9/EA025588.jpg",
+      "localImage": "assets/news/4624944.jpg"
+    },
+    {
       "id": "4624876",
       "title": "Spain U17 World Cup finalists return",
       "description": "Ebrima Tunkara, Sergi Mayans, Iu Martínez, Jordi Pesquer, Raúl Expósito, Baba Kourouma and Roberto Tomás all part of the Spain squad who finished runners-up to Italy",
       "category": "Barça Youth",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2026-12-16",
       "dateLabel": "December 16",
       "source": "https://www.fcbarcelona.com/en/football/barca-academy/news/4624876/spain-u17-world-cup-finalists-return",
@@ -31,7 +55,7 @@ window.BARCA_NEWS = {
       "title": "The Barça Foundation and Iniesta Experience inspire young people",
       "description": "Around 40 participants in the Barça Foundation’s emotional health programme visited the interactive space dedicated to Andrés Iniesta and attended a talk by Àlex Roca, a Foundation ambassador and an example of resilience and determination",
       "category": "",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-16",
       "dateLabel": "December 16",
       "source": "https://www.fcbarcelona.com/en/news/4624759/barca-foundation-and-iniesta-experience-el-joc-interior-bring-the-values-of-personal-growth-and-overcoming-challenges-to-young-people-in-esportivament",
@@ -43,7 +67,7 @@ window.BARCA_NEWS = {
       "title": "Another debut under Flick",
       "description": "Orian Goren has made his first team debut, joining a long list of young talents handed their first appearance by the German coach since the summer of 2024",
       "category": "First Team",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-16",
       "dateLabel": "December 16",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4624736/another-la-masia-graduate-debuts-under-flick",
@@ -55,7 +79,7 @@ window.BARCA_NEWS = {
       "title": "João Cancelo and his three assist record",
       "description": "The Portuguese player's performance against Zaragoza place him in the Barça history books",
       "category": "First Team",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-12-16",
       "dateLabel": "December 16",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4624690/joao-cancelo-and-his-three-assist-record",
@@ -67,7 +91,7 @@ window.BARCA_NEWS = {
       "title": "BACLA 2026: Home win in record-setting edition",
       "description": "Dominican Republic teams win the four categories in this edition",
       "category": "",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-16",
       "dateLabel": "December 16",
       "source": "https://www.fcbarcelona.com/en/news/4624284/bacla-2026-home-win-in-record-setting-edition",
@@ -193,30 +217,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/13/f263330b-5e7a-4546-9302-4acc3707f8f2/3200x2000_Horarios-Zaragoza_15_12_26.png",
       "localImage": "assets/news/4623103.png"
-    },
-    {
-      "id": "4623446",
-      "title": "PREVIEW | Zaragoza v Barça",
-      "description": "The opening Copa del Rey fixture is against a traditional giant of Spanish football that has fallen on hard times",
-      "category": "First Team",
-      "relativeTime": "Published date 15 Dec 26",
-      "publishedDate": "2026-12-15",
-      "dateLabel": "December 15",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4623446/preview-real-zaragoza-v-fc-barcelona",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/15/796302f6-2c95-4a63-b015-e3a5d60bb5e5/WEB-zaragoza-MD.png",
-      "localImage": "assets/news/4623446.png"
-    },
-    {
-      "id": "4623445",
-      "title": "Gatorade® Returns to FC Barcelona as Official Hydration Partner",
-      "description": "The new agreement marks a return by Gatorade to FC Barcelona, bringing decades of sports science expertise to a new global partnership",
-      "category": "Club",
-      "relativeTime": "Published date 15 Dec 26",
-      "publishedDate": "2026-12-15",
-      "dateLabel": "December 15",
-      "source": "https://www.fcbarcelona.com/en/club/news/4623445/gatorade-returns-to-fc-barcelona-as-official-hydration-partner",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/14/c79716ea-7cd9-4720-99d9-cddafaeaab20/3200x2000-Gatorade-Anouncement-KV-FINAL2.jpg",
-      "localImage": "assets/news/4623445.jpg"
     }
   ]
 };
