@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-18T17:52:45.015Z",
+  "generatedAt": "2026-12-18T21:53:21.657Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Laporta meets with the coaches",
       "description": "FC Barcelona president visits Ciutat Esportiva on Friday for the traditional pre-Christmas photo",
       "category": "Club",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 6 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/club/news/4625826/president-joan-laporta-meets-with-the-coaches-of-the-professional-teams-ahead-of-christmas",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Sporting Gijón in the Copa del Rey",
       "description": "The blaugranes will be at home for the one off tie to be played on 5/6/7 January",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Benfica or Manchester City in UWCL quarter finals",
       "description": "Draw made his Friday means either Portuguese or Portuguese opposition in the first knockout fixture",
       "category": "Women",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4625708/benfica-or-manchester-city-in-uwcl-quarter-finals",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "'Pedri and Xavi Espart are available'",
       "description": "In his pre-game press conference ahead of Barça v Real Sociedad, the German coach highlights the team's excellent current form",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Last session before Real Sociedad",
       "description": "Pedri and Xavi Espart have stepped up their training ahead of the visit of the Basque side",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625741/last-session-before-real-sociedad",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Fond memories of final games of the year",
       "description": "So far this century, Barça have recorded 16 wins, six draws and just three defeats",
       "category": "First Team",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625410/fond-memories-of-final-games-of-the-year",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4624759.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-18T17:52:45.015Z",
+  "newsUpdatedAt": "2026-12-18T21:53:21.657Z",
   "archive": {}
 };
