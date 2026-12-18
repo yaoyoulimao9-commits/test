@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-18T00:28:12.450Z",
+  "generatedAt": "2026-12-18T05:53:01.251Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "FC Barcelona Statement",
       "description": "At today’s meeting of the FC Barcelona Board of Directors, several matters were discussed, including the events planned around the first football team’s match against Real Sociedad",
       "category": "Club",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-17",
       "dateLabel": "December 17",
       "source": "https://www.fcbarcelona.com/en/club/news/4625374/fc-barcelona-statement",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "'I'm proud to make my first team debut'",
       "description": "La Masia player also promises to work hard to earn further opportunities",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-17",
       "dateLabel": "December 17",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625337/orian-goren-im-proud-to-make-my-first-team-debut",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Pedri back with the group",
       "description": "Canary Islander does part of the session with his teammates, as he steps up his return from the injury picked up against Celta de Vigo",
       "category": "First Team",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-17",
       "dateLabel": "December 17",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625253/pedri-back-with-the-group",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Objective: end the year with a win",
       "description": "The blaugranes host Real Sociedad in the final match of the year and it's important not to get complacent despite previous results",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-12-17",
       "dateLabel": "December 17",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "When and where to watch Barça v Real Sociedad",
       "description": "International viewing guide to this weekend's fixture at Spotify Camp Nou, the blaugranes final game of 2026",
       "category": "First Team",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-12-17",
       "dateLabel": "December 17",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça Academy Qingdao celebrates a special day",
       "description": "The Chinese Academy brings together boys and girls from its four centres",
       "category": "",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-12-17",
       "dateLabel": "December 17",
       "source": "https://www.fcbarcelona.com/en/news/4624909/barca-academy-qingdao-celebrates-a-special-day",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4623603.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-18T00:28:12.450Z",
+  "newsUpdatedAt": "2026-12-18T05:53:01.251Z",
   "archive": {}
 };
