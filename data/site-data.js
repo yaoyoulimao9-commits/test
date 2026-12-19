@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-19T06:56:12.809Z",
+  "generatedAt": "2026-12-19T13:09:28.519Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,35 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4625710",
+      "title": "Two new faces in the squad",
+      "description": "Pedri and Xavi Espart both receive the medical all-clear and are called up for the last game of the year",
+      "category": "First Team",
+      "relativeTime": "Published date 40 Mins ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/d4b7ab4f-befc-4f22-b72c-ad9723db9caf/_MGA8324.jpg",
+      "localImage": "assets/news/4625710.jpg"
+    },
+    {
+      "id": "4625210",
+      "title": "PREVIEW | Barça v Real Sociedad",
+      "description": "Blaugranes looking to round off 2026 with a twelfth consecutive victory, which would set a new record under Hansi Flick",
+      "category": "First Team",
+      "relativeTime": "Published date 5 hrs ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/17/d38f8f59-1794-4076-9e06-c261baf2e11d/_MGA3706.jpg",
+      "localImage": "assets/news/4625210.jpg"
+    },
+    {
       "id": "4625916",
       "title": "Barça 97-106 Virtus Bologna: Defeat at the Palau",
       "description": "Els d'Aleksander Sekulić perden un partit en què han anat a remolc en tot moment i sumen la setena derrota consecutiva a l'Eurolliga",
       "category": "Basketball",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4625916/barca-97-106-virtus-bologna-defeat-at-the-palau",
@@ -6363,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Laporta meets with the coaches",
       "description": "FC Barcelona president visits Ciutat Esportiva on Friday for the traditional pre-Christmas photo",
       "category": "Club",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/club/news/4625826/president-joan-laporta-meets-with-the-coaches-of-the-professional-teams-ahead-of-christmas",
@@ -6375,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Sporting Gijón in the Copa del Rey",
       "description": "The blaugranes will be at home for the one off tie to be played on 5/6/7 January",
       "category": "First Team",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 18 Dec 26",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey",
@@ -6387,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Benfica or Manchester City in UWCL quarter finals",
       "description": "Draw made his Friday means either Portuguese or Portuguese opposition in the first knockout fixture",
       "category": "Women",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 18 Dec 26",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4625708/benfica-or-manchester-city-in-uwcl-quarter-finals",
@@ -6399,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "'Pedri and Xavi Espart are available'",
       "description": "In his pre-game press conference ahead of Barça v Real Sociedad, the German coach highlights the team's excellent current form",
       "category": "First Team",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 18 Dec 26",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available",
@@ -6411,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Last session before Real Sociedad",
       "description": "Pedri and Xavi Espart have stepped up their training ahead of the visit of the Basque side",
       "category": "First Team",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 18 Dec 26",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625741/last-session-before-real-sociedad",
@@ -6423,7 +6447,7 @@ window.BARCA_DATA = {
       "title": "Fond memories of final games of the year",
       "description": "So far this century, Barça have recorded 16 wins, six draws and just three defeats",
       "category": "First Team",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 18 Dec 26",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625410/fond-memories-of-final-games-of-the-year",
@@ -6537,32 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/06ad8ec2-6247-4f22-8922-68450ef3dfc9/EA025588.jpg",
       "localImage": "assets/news/4624944.jpg"
-    },
-    {
-      "id": "4624876",
-      "title": "Spain U17 World Cup finalists return",
-      "description": "Ebrima Tunkara, Sergi Mayans, Iu Martínez, Jordi Pesquer, Raúl Expósito, Baba Kourouma and Roberto Tomás all part of the Spain squad who finished runners-up to Italy",
-      "category": "Barça Youth",
-      "relativeTime": "Published date 16 Dec 26",
-      "publishedDate": "2026-12-16",
-      "dateLabel": "December 16",
-      "source": "https://www.fcbarcelona.com/en/football/barca-academy/news/4624876/spain-u17-world-cup-finalists-return",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/3c9bebfd-95b4-4837-807b-6ee26a0efb9e/WhatsApp-Image-2026-12-16-at-15.59.33.jpeg",
-      "localImage": "assets/news/4624876.jpg"
-    },
-    {
-      "id": "4421136",
-      "title": "Christmas Schedule for Penyes Services Office",
-      "description": "",
-      "category": "",
-      "relativeTime": "Published date 16 Dec 26",
-      "publishedDate": "2026-12-16",
-      "dateLabel": "December 16",
-      "source": "https://www.fcbarcelona.com/en/news/4421136/christmas-schedule-for-penyes-services-office",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2020/12/24/86ef6e44-49b2-4426-96d6-a57b769fbbd1/B2ViDWVIAAAOYcN.jpeg",
-      "localImage": "assets/news/4421136.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-19T06:56:12.809Z",
+  "newsUpdatedAt": "2026-12-19T13:09:28.519Z",
   "archive": {}
 };
