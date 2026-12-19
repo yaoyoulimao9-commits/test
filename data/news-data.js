@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-19T17:52:46.449Z",
+  "updatedAt": "2026-12-19T21:11:50.641Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "Two new faces in the squad",
       "description": "Pedri and Xavi Espart both receive the medical all-clear and are called up for the last game of the year",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 8 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad",
@@ -19,7 +19,7 @@ window.BARCA_NEWS = {
       "title": "PREVIEW | Barça v Real Sociedad",
       "description": "Blaugranes looking to round off 2026 with a twelfth consecutive victory, which would set a new record under Hansi Flick",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad",
@@ -31,7 +31,7 @@ window.BARCA_NEWS = {
       "title": "Barça 97-106 Virtus Bologna: Defeat at the Palau",
       "description": "Els d'Aleksander Sekulić perden un partit en què han anat a remolc en tot moment i sumen la setena derrota consecutiva a l'Eurolliga",
       "category": "Basketball",
-      "relativeTime": "Published date 19 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4625916/barca-97-106-virtus-bologna-defeat-at-the-palau",
