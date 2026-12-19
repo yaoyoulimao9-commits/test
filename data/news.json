@@ -1,15 +1,27 @@
 {
-  "updatedAt": "2026-12-18T21:53:21.650Z",
+  "updatedAt": "2026-12-19T01:13:40.790Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "sourceName": "FC Barcelona Official Channel",
   "note": "资讯标题、摘要、分类、发布时间与图片均来自 FC Barcelona 官方新闻页；中文翻译为本站便于阅读所作。",
   "items": [
     {
+      "id": "4625916",
+      "title": "Barça 97-106 Virtus Bologna: Defeat at the Palau",
+      "description": "Els d'Aleksander Sekulić perden un partit en què han anat a remolc en tot moment i sumen la setena derrota consecutiva a l'Eurolliga",
+      "category": "Basketball",
+      "relativeTime": "Published date 3 hrs ago",
+      "publishedDate": "2026-12-18",
+      "dateLabel": "December 18",
+      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4625916/barca-97-106-virtus-bologna-defeat-at-the-palau",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/18/8262450e-0c71-47bb-b521-3cb54b885e86/JC015051.jpg",
+      "localImage": "assets/news/4625916.jpg"
+    },
+    {
       "id": "4625826",
       "title": "Laporta meets with the coaches",
       "description": "FC Barcelona president visits Ciutat Esportiva on Friday for the traditional pre-Christmas photo",
       "category": "Club",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/club/news/4625826/president-joan-laporta-meets-with-the-coaches-of-the-professional-teams-ahead-of-christmas",
@@ -21,7 +33,7 @@
       "title": "Sporting Gijón in the Copa del Rey",
       "description": "The blaugranes will be at home for the one off tie to be played on 5/6/7 January",
       "category": "First Team",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey",
@@ -33,7 +45,7 @@
       "title": "Benfica or Manchester City in UWCL quarter finals",
       "description": "Draw made his Friday means either Portuguese or Portuguese opposition in the first knockout fixture",
       "category": "Women",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4625708/benfica-or-manchester-city-in-uwcl-quarter-finals",
@@ -45,7 +57,7 @@
       "title": "'Pedri and Xavi Espart are available'",
       "description": "In his pre-game press conference ahead of Barça v Real Sociedad, the German coach highlights the team's excellent current form",
       "category": "First Team",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available",
@@ -57,7 +69,7 @@
       "title": "Last session before Real Sociedad",
       "description": "Pedri and Xavi Espart have stepped up their training ahead of the visit of the Basque side",
       "category": "First Team",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625741/last-session-before-real-sociedad",
@@ -69,7 +81,7 @@
       "title": "Fond memories of final games of the year",
       "description": "So far this century, Barça have recorded 16 wins, six draws and just three defeats",
       "category": "First Team",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625410/fond-memories-of-final-games-of-the-year",
@@ -207,18 +219,6 @@
       "source": "https://www.fcbarcelona.com/en/news/4421136/christmas-schedule-for-penyes-services-office",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2020/12/24/86ef6e44-49b2-4426-96d6-a57b769fbbd1/B2ViDWVIAAAOYcN.jpeg",
       "localImage": "assets/news/4421136.jpg"
-    },
-    {
-      "id": "4624759",
-      "title": "The Barça Foundation and Iniesta Experience inspire young people",
-      "description": "Around 40 participants in the Barça Foundation’s emotional health programme visited the interactive space dedicated to Andrés Iniesta and attended a talk by Àlex Roca, a Foundation ambassador and an example of resilience and determination",
-      "category": "",
-      "relativeTime": "Published date 16 Dec 26",
-      "publishedDate": "2026-12-16",
-      "dateLabel": "December 16",
-      "source": "https://www.fcbarcelona.com/en/news/4624759/barca-foundation-and-iniesta-experience-el-joc-interior-bring-the-values-of-personal-growth-and-overcoming-challenges-to-young-people-in-esportivament",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/8955a03e-a9a3-4613-afbf-dba4e566c30b/FUNDACIO-BARC-A_INIESTA-EXPERIENCE-44.jpg",
-      "localImage": "assets/news/4624759.jpg"
     }
   ]
 }
