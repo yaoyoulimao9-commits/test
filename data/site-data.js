@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-19T21:11:50.645Z",
+  "generatedAt": "2026-12-19T23:59:43.172Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,71 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4626338",
+      "title": "Hansi Flick: 'Culers can be very proud of their team'",
+      "description": "The German coach have his reaction to his team's win over Real Sociedad",
+      "category": "First Team",
+      "relativeTime": "Published date 52 Mins ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/5de94caa-aee9-4d56-bc1a-67b88edfc9d0/_MGA9109.jpg",
+      "localImage": "assets/news/4626338.jpg"
+    },
+    {
+      "id": "4626254",
+      "title": "Barça 3-0 Real Sociedad: Winning end to 2026",
+      "description": "An early Raphinha brace and a stunning strike from João Cancelo seal a twelfth consecutive victory despite the first-half dismissal of Gerard Martín",
+      "category": "First Team",
+      "relativeTime": "Published date 1 hr ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/47c971dc-5874-43d5-b365-bab5469fe6ff/_MGA8832.jpg",
+      "localImage": "assets/news/4626254.jpg"
+    },
+    {
+      "id": "4625269",
+      "title": "Best run of wins in the Flick era",
+      "description": "Barça string together 12 victories in a row to make this the best winning run since the German became coach",
+      "category": "First Team",
+      "relativeTime": "Published date 1 hr ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/8a7a3964-d62a-4860-bdbd-4a1dbb4fab00/_MGA9068_1.jpg",
+      "localImage": "assets/news/4625269.jpg"
+    },
+    {
+      "id": "4626306",
+      "title": "Xavi Espart and Pedri back after injury",
+      "description": "The defender and the midfielder both came on in the second half of the win over Real Sociedad",
+      "category": "First Team",
+      "relativeTime": "Published date 1 hr ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/30777fbb-7d89-45f2-94b1-a0a978a270de/DAG-073-_M7A9014.JPG",
+      "localImage": "assets/news/4626306.jpg"
+    },
+    {
+      "id": "4626191",
+      "title": "Barça 43-29 León: Team effort seals victory",
+      "description": "Blaugranes round off their home fixtures for 2026 with a convincing win and continue to rack up league points",
+      "category": "Handball",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-19",
+      "dateLabel": "December 19",
+      "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4626191/barca-43-29-ademar-leon-team-effort-seals-victory",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/053d9343-1019-4b4b-9cad-1654965fc812/2026-12-19_FCBHANDBOLvsADEMAR_134.JPG",
+      "localImage": "assets/news/4626191.jpg"
+    },
+    {
       "id": "4625710",
       "title": "Two new faces in the squad",
       "description": "Pedri and Xavi Espart both receive the medical all-clear and are called up for the last game of the year",
       "category": "First Team",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad",
@@ -6363,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "PREVIEW | Barça v Real Sociedad",
       "description": "Blaugranes looking to round off 2026 with a twelfth consecutive victory, which would set a new record under Hansi Flick",
       "category": "First Team",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad",
@@ -6375,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Barça 97-106 Virtus Bologna: Defeat at the Palau",
       "description": "Els d'Aleksander Sekulić perden un partit en què han anat a remolc en tot moment i sumen la setena derrota consecutiva a l'Eurolliga",
       "category": "Basketball",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 18 Dec 26",
       "publishedDate": "2026-12-18",
       "dateLabel": "December 18",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4625916/barca-97-106-virtus-bologna-defeat-at-the-palau",
@@ -6501,68 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/05/007cd5b6-e488-4b1e-a974-9b3e982280ff/_MGA3663.jpg",
       "localImage": "assets/news/4625227.jpg"
-    },
-    {
-      "id": "4624896",
-      "title": "When and where to watch Barça v Real Sociedad",
-      "description": "International viewing guide to this weekend's fixture at Spotify Camp Nou, the blaugranes final game of 2026",
-      "category": "First Team",
-      "relativeTime": "Published date 17 Dec 26",
-      "publishedDate": "2026-12-17",
-      "dateLabel": "December 17",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/783dc264-06d7-4002-9942-df676e15aed6/3200x2000_Horarios-RealSociedad_19_12_26.png",
-      "localImage": "assets/news/4624896.png"
-    },
-    {
-      "id": "4624909",
-      "title": "Barça Academy Qingdao celebrates a special day",
-      "description": "The Chinese Academy brings together boys and girls from its four centres",
-      "category": "",
-      "relativeTime": "Published date 17 Dec 26",
-      "publishedDate": "2026-12-17",
-      "dateLabel": "December 17",
-      "source": "https://www.fcbarcelona.com/en/news/4624909/barca-academy-qingdao-celebrates-a-special-day",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/399dbb00-178f-41d1-9fdb-b82c89ddffc1/02.jpg",
-      "localImage": "assets/news/4624909.jpg"
-    },
-    {
-      "id": "4624943",
-      "title": "CP Voltregà Movento Stern 1-5 Barça: Another big win",
-      "description": "Keeper Arnau Martínez's stellar performance allowed the blaugranes to pick up three more points in the league / PHOTO: Marina Arisa",
-      "category": "Roller Hockey",
-      "relativeTime": "Published date 16 Dec 26",
-      "publishedDate": "2026-12-16",
-      "dateLabel": "December 16",
-      "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4624943/cp-voltrega-movento-stern-1-5-barca-another-big-win",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/5c0b58eb-2585-4fdb-96ee-5886b4c1edc4/WhatsApp-Image-2026-12-16-at-22.04.46.jpg",
-      "localImage": "assets/news/4624943.jpg"
-    },
-    {
-      "id": "4624936",
-      "title": "Kosner Baskonia 78-72 Barça: Defeat in Vitoria",
-      "description": "The blaugranes suffer another loss in the Euroleague after a third quarter to forget",
-      "category": "Basketball",
-      "relativeTime": "Published date 16 Dec 26",
-      "publishedDate": "2026-12-16",
-      "dateLabel": "December 16",
-      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4624936/kosner-baskonia-78-72-barca-defeat-in-vitoria",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/c6aaf3db-ddde-4147-b64a-64854408d21e/IS2A4936_copia_m7bJQrgJ_20261216084457.jpg.jpeg",
-      "localImage": "assets/news/4624936.jpg"
-    },
-    {
-      "id": "4624944",
-      "title": "Tough night in Munich (4-2)",
-      "description": "Blaugranes lose the final match of the UWCL league phase, albeit they have already qualified for the quarterfinals",
-      "category": "Women",
-      "relativeTime": "Published date 16 Dec 26",
-      "publishedDate": "2026-12-16",
-      "dateLabel": "December 16",
-      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/16/06ad8ec2-6247-4f22-8922-68450ef3dfc9/EA025588.jpg",
-      "localImage": "assets/news/4624944.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-19T21:11:50.645Z",
+  "newsUpdatedAt": "2026-12-19T23:59:43.172Z",
   "archive": {}
 };
