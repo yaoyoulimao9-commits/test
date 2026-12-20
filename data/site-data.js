@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-20T16:05:33.954Z",
+  "generatedAt": "2026-12-20T20:01:14.083Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4626576",
+      "title": "Industrious victory to end the year (0-1)",
+      "description": "A late Quer goal gives the blaugranes the win in this hard-fought match",
+      "category": "Barça Atlètic",
+      "relativeTime": "Published date 2 hrs ago",
+      "publishedDate": "2026-12-20",
+      "dateLabel": "December 20",
+      "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4626576/calamocha-0-1-barca-atletic-industrious-victory-to-end-the-year",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/b181d95c-3096-49e5-9b66-719c14d969ec/WhatsApp-Image-2026-12-20-at-16.42.14.jpeg",
+      "localImage": "assets/news/4626576.jpg"
+    },
+    {
       "id": "4626519",
       "title": "Barça 6-1 Wanapix: Win to round off 2026",
       "description": "The Barça futsal team took victory in their final game of the year at the Palau Bluagrana",
       "category": "Futsal",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 6 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4626519/barca-6-1-wanapix-win-to-round-off-2026",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Barça's 2026 in stats",
       "description": "48 wins, 171 goals and a whole lot more from the blaugranes over the last 12 months",
       "category": "First Team",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 7 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626540/fc-barcelonas-2026-in-stats",
@@ -6375,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Record number of wins in a year",
       "description": "The blaugranes have recorded 33 league wins in a calendar year, equalling a Club record",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626511/record-number-of-wins-in-a-year",
@@ -6387,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Hansi Flick: 'Culers can be very proud of their team'",
       "description": "The German coach have his reaction to his team's win over Real Sociedad",
       "category": "First Team",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team",
@@ -6399,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça 3-0 Real Sociedad: Winning end to 2026",
       "description": "An early Raphinha brace and a stunning strike from João Cancelo seal a twelfth consecutive victory despite the first-half dismissal of Gerard Martín",
       "category": "First Team",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026",
@@ -6411,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Best run of wins in the Flick era",
       "description": "Barça string together 12 victories in a row to make this the best winning run since the German became coach",
       "category": "First Team",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era",
@@ -6423,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Xavi Espart and Pedri back after injury",
       "description": "The defender and the midfielder both came on in the second half of the win over Real Sociedad",
       "category": "First Team",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury",
@@ -6435,7 +6447,7 @@ window.BARCA_DATA = {
       "title": "Barça 43-29 León: Team effort seals victory",
       "description": "Blaugranes round off their home fixtures for 2026 with a convincing win and continue to rack up league points",
       "category": "Handball",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 19 Dec 26",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4626191/barca-43-29-ademar-leon-team-effort-seals-victory",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625410/fond-memories-of-final-games-of-the-year",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2025/08/11/5221faa1-c0c8-4459-82a2-34fb25753815/Estudiantes-FCB1-2MundialdeClubs2009-2010_pic_fcb-estudiantes-finalmundial30.jpg",
       "localImage": "assets/news/4625410.jpg"
-    },
-    {
-      "id": "4625374",
-      "title": "FC Barcelona Statement",
-      "description": "At today’s meeting of the FC Barcelona Board of Directors, several matters were discussed, including the events planned around the first football team’s match against Real Sociedad",
-      "category": "Club",
-      "relativeTime": "Published date 17 Dec 26",
-      "publishedDate": "2026-12-17",
-      "dateLabel": "December 17",
-      "source": "https://www.fcbarcelona.com/en/club/news/4625374/fc-barcelona-statement",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2025/10/08/cd935dd1-a04a-4a23-8a32-7bbdeb79a573/16x9_FCBSTATEMENT_2025-02.jpg",
-      "localImage": "assets/news/4625374.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-20T16:05:33.954Z",
+  "newsUpdatedAt": "2026-12-20T20:01:14.083Z",
   "archive": {}
 };
