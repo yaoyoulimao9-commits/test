@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-20T04:50:33.083Z",
+  "generatedAt": "2026-12-20T10:45:30.565Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Hansi Flick: 'Culers can be very proud of their team'",
       "description": "The German coach have his reaction to his team's win over Real Sociedad",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Barça 3-0 Real Sociedad: Winning end to 2026",
       "description": "An early Raphinha brace and a stunning strike from João Cancelo seal a twelfth consecutive victory despite the first-half dismissal of Gerard Martín",
       "category": "First Team",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Best run of wins in the Flick era",
       "description": "Barça string together 12 victories in a row to make this the best winning run since the German became coach",
       "category": "First Team",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Xavi Espart and Pedri back after injury",
       "description": "The defender and the midfielder both came on in the second half of the win over Real Sociedad",
       "category": "First Team",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Barça 43-29 León: Team effort seals victory",
       "description": "Blaugranes round off their home fixtures for 2026 with a convincing win and continue to rack up league points",
       "category": "Handball",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4626191/barca-43-29-ademar-leon-team-effort-seals-victory",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Two new faces in the squad",
       "description": "Pedri and Xavi Espart both receive the medical all-clear and are called up for the last game of the year",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 22 hrs ago",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad",
@@ -6423,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "PREVIEW | Barça v Real Sociedad",
       "description": "Blaugranes looking to round off 2026 with a twelfth consecutive victory, which would set a new record under Hansi Flick",
       "category": "First Team",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 19 Dec 26",
       "publishedDate": "2026-12-19",
       "dateLabel": "December 19",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4625227.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-20T04:50:33.083Z",
+  "newsUpdatedAt": "2026-12-20T10:45:30.565Z",
   "archive": {}
 };
