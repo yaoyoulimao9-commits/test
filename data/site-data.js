@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-21T02:38:04.121Z",
+  "generatedAt": "2026-12-21T10:24:44.331Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4625762",
+      "title": "Men’s and women’s open training sessions",
+      "description": "Members have a 24-hour priority booking window from Monday for the men’s and women’s Christmas open training sessions, with proceeds going to paediatric palliative care",
+      "category": "Club",
+      "relativeTime": "Published date 23 Mins ago",
+      "publishedDate": "2026-12-21",
+      "dateLabel": "December 21",
+      "source": "https://www.fcbarcelona.com/en/club/news/4625762/mens-and-womens-open-training-sessions",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/18/22cf133f-e153-4c62-bc0c-1a212fed2566/2612_Entrenament_Portes_Obertes_Web_Hero_3200x2000_01_CAT.jpg",
+      "localImage": "assets/news/4625762.jpg"
+    },
+    {
       "id": "4626619",
       "title": "Into the Copa quarterfinals (0-5)",
       "description": "Five goal showing at the Las Gaunas stadium to seal passage into the next round",
       "category": "Women",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4626619/logronyo-united-0-5-barca-into-the-copa-quarterfinals",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Defeat at the Palau (4-5)",
       "description": "Visitors claim victory in an exciting game in which the blaugranes drew back level from 1-4 down",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4626612/barca-4-5-pons-lleida-defeat-at-the-palau",
@@ -6375,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Last-gasp defeat (92-91)",
       "description": "Sekulić's side lose a very tight game that could have gone either way at the end",
       "category": "Basketball",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4626586/surne-bilbao-92-91-barca-last-gasp-defeat",
@@ -6387,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Industrious victory to end the year (0-1)",
       "description": "A late Quer goal gives the blaugranes the win in this hard-fought match",
       "category": "Barça Atlètic",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4626576/calamocha-0-1-barca-atletic-industrious-victory-to-end-the-year",
@@ -6399,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça 6-1 Wanapix: Win to round off 2026",
       "description": "The Barça futsal team took victory in their final game of the year at the Palau Bluagrana",
       "category": "Futsal",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4626519/barca-6-1-wanapix-win-to-round-off-2026",
@@ -6411,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Barça's 2026 in stats",
       "description": "48 wins, 171 goals and a whole lot more from the blaugranes over the last 12 months",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626540/fc-barcelonas-2026-in-stats",
@@ -6423,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Record number of wins in a year",
       "description": "The blaugranes have recorded 33 league wins in a calendar year, equalling a Club record",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 20 Dec 26",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626511/record-number-of-wins-in-a-year",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/15/8b9e0e5c-5d17-479a-b96d-39cce1d67deb/_MGA7887.jpg",
       "localImage": "assets/news/4625679.jpg"
-    },
-    {
-      "id": "4625708",
-      "title": "Benfica or Manchester City in UWCL quarter finals",
-      "description": "Draw made his Friday means either Portuguese or Portuguese opposition in the first knockout fixture",
-      "category": "Women",
-      "relativeTime": "Published date 18 Dec 26",
-      "publishedDate": "2026-12-18",
-      "dateLabel": "December 18",
-      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4625708/benfica-or-manchester-city-in-uwcl-quarter-finals",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/18/87baa903-714f-478e-a89b-2a23b1bc3776/DSC05137.jpg",
-      "localImage": "assets/news/4625708.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-21T02:38:04.121Z",
+  "newsUpdatedAt": "2026-12-21T10:24:44.331Z",
   "archive": {}
 };
