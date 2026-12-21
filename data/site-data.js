@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-20T23:27:28.273Z",
+  "generatedAt": "2026-12-21T02:38:04.121Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Into the Copa quarterfinals (0-5)",
       "description": "Five goal showing at the Las Gaunas stadium to seal passage into the next round",
       "category": "Women",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 5 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4626619/logronyo-united-0-5-barca-into-the-copa-quarterfinals",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Defeat at the Palau (4-5)",
       "description": "Visitors claim victory in an exciting game in which the blaugranes drew back level from 1-4 down",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 6 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4626612/barca-4-5-pons-lleida-defeat-at-the-palau",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Last-gasp defeat (92-91)",
       "description": "Sekulić's side lose a very tight game that could have gone either way at the end",
       "category": "Basketball",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 7 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4626586/surne-bilbao-92-91-barca-last-gasp-defeat",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Industrious victory to end the year (0-1)",
       "description": "A late Quer goal gives the blaugranes the win in this hard-fought match",
       "category": "Barça Atlètic",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4626576/calamocha-0-1-barca-atletic-industrious-victory-to-end-the-year",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Barça 6-1 Wanapix: Win to round off 2026",
       "description": "The Barça futsal team took victory in their final game of the year at the Palau Bluagrana",
       "category": "Futsal",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4626519/barca-6-1-wanapix-win-to-round-off-2026",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Barça's 2026 in stats",
       "description": "48 wins, 171 goals and a whole lot more from the blaugranes over the last 12 months",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626540/fc-barcelonas-2026-in-stats",
@@ -6423,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Record number of wins in a year",
       "description": "The blaugranes have recorded 33 league wins in a calendar year, equalling a Club record",
       "category": "First Team",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626511/record-number-of-wins-in-a-year",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4625708.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-20T23:27:28.273Z",
+  "newsUpdatedAt": "2026-12-21T02:38:04.121Z",
   "archive": {}
 };
