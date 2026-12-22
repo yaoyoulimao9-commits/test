@@ -1,13 +1,37 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-22T16:40:41.055Z",
+  "updatedAt": "2026-12-22T21:54:30.782Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4627441",
+      "title": "Torrelavega 27-34 Barça: Perfect first half",
+      "description": "Barça end 2026 with a perfect record in the first half of the league season",
+      "category": "Handball",
+      "relativeTime": "Published date 1 hr ago",
+      "publishedDate": "2026-12-22",
+      "dateLabel": "December 22",
+      "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4627441/torrelavega-27-34-fc-barcelona-perfect-first-half",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/e1999913-0508-4d3a-824e-873654a1071f/_PAL0644-Dani-Vazquez.JPG",
+      "localImage": "assets/news/4627441.jpg"
+    },
+    {
+      "id": "4627015",
+      "title": "Patri 2029",
+      "description": "Barça Femeni captain to extend her ties to the club by a further two years",
+      "category": "Women",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-22",
+      "dateLabel": "December 22",
+      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627015/patri-guijarro-renews-until-2029",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/cb616f97-1633-4538-bfc2-2e976b9ad17e/WEB-ContractRenewal_2029-PATRI.jpg",
+      "localImage": "assets/news/4627015.jpg"
+    },
     {
       "id": "4627338",
       "title": "Leading the league at the winter break bodes well",
       "description": "Barça leading the league at the winter break has led to title wins on 11 out of 14 occasions in the 21st century",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well",
@@ -19,7 +43,7 @@ window.BARCA_NEWS = {
       "title": "Barça Academy Querétaro supporting the community",
       "description": "Members of the academy gave out supplies and presents to those in need in the mountain areas around Querétaro",
       "category": "",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/news/4627313/barca-academy-queretaro-supporting-the-community",
@@ -31,7 +55,7 @@ window.BARCA_NEWS = {
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
       "category": "Club",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
@@ -43,7 +67,7 @@ window.BARCA_NEWS = {
       "title": "Joan Laporta: 'You are the present and, above all, the future of Barça'",
       "description": "FC Barcelona president spent time with 650 athletes and coaches from the club’s youth teams",
       "category": "Club",
-      "relativeTime": "Published date 20 hrs ago",
+      "relativeTime": "Published date 21 Dec 26",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4627096/joan-laporta-you-are-the-present-and-above-all-the-future-of-barca",
@@ -55,7 +79,7 @@ window.BARCA_NEWS = {
       "title": "Cubarsí named best Catalan player",
       "description": "Barça defender leads an all-blaugrana top three at the 14th Catalan Football Stars Gala, with Lamine Yamal second and Eric Garcia third",
       "category": "Club",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 21 Dec 26",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4627091/cubarsi-named-best-catalan-player-of-the-202526-season",
@@ -193,30 +217,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/5de94caa-aee9-4d56-bc1a-67b88edfc9d0/_MGA9109.jpg",
       "localImage": "assets/news/4626338.jpg"
-    },
-    {
-      "id": "4626254",
-      "title": "Barça 3-0 Real Sociedad: Winning end to 2026",
-      "description": "An early Raphinha brace and a stunning strike from João Cancelo seal a twelfth consecutive victory despite the first-half dismissal of Gerard Martín",
-      "category": "First Team",
-      "relativeTime": "Published date 19 Dec 26",
-      "publishedDate": "2026-12-19",
-      "dateLabel": "December 19",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/47c971dc-5874-43d5-b365-bab5469fe6ff/_MGA8832.jpg",
-      "localImage": "assets/news/4626254.jpg"
-    },
-    {
-      "id": "4625269",
-      "title": "Best run of wins in the Flick era",
-      "description": "Barça string together 12 victories in a row to make this the best winning run since the German became coach",
-      "category": "First Team",
-      "relativeTime": "Published date 19 Dec 26",
-      "publishedDate": "2026-12-19",
-      "dateLabel": "December 19",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/8a7a3964-d62a-4860-bdbd-4a1dbb4fab00/_MGA9068_1.jpg",
-      "localImage": "assets/news/4625269.jpg"
     }
   ]
 };
