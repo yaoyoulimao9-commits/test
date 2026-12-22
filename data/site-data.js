@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-22T08:49:20.795Z",
+  "generatedAt": "2026-12-22T16:40:41.058Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,47 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4627338",
+      "title": "Leading the league at the winter break bodes well",
+      "description": "Barça leading the league at the winter break has led to title wins on 11 out of 14 occasions in the 21st century",
+      "category": "First Team",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-22",
+      "dateLabel": "December 22",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/6ceae5c6-c7f9-4c8b-915f-ce8fd0f87e75/DAG-094-_M1A4247.JPG",
+      "localImage": "assets/news/4627338.jpg"
+    },
+    {
+      "id": "4627313",
+      "title": "Barça Academy Querétaro supporting the community",
+      "description": "Members of the academy gave out supplies and presents to those in need in the mountain areas around Querétaro",
+      "category": "",
+      "relativeTime": "Published date 5 hrs ago",
+      "publishedDate": "2026-12-22",
+      "dateLabel": "December 22",
+      "source": "https://www.fcbarcelona.com/en/news/4627313/barca-academy-queretaro-supporting-the-community",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/0158b555-a775-4f9e-bbb3-ea70db45c552/1.jpeg",
+      "localImage": "assets/news/4627313.jpg"
+    },
+    {
+      "id": "4627122",
+      "title": "Barçaland 2026 is here",
+      "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
+      "category": "Club",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-22",
+      "dateLabel": "December 22",
+      "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/10/34b47812-341d-4f70-a016-6f2efe900fff/2612_Bar-aland_Web_Hero_3200x2000_01_ESP_A.jpg",
+      "localImage": "assets/news/4627122.jpg"
+    },
+    {
       "id": "4627096",
       "title": "Joan Laporta: 'You are the present and, above all, the future of Barça'",
       "description": "FC Barcelona president spent time with 650 athletes and coaches from the club’s youth teams",
       "category": "Club",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4627096/joan-laporta-you-are-the-present-and-above-all-the-future-of-barca",
@@ -6363,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Cubarsí named best Catalan player",
       "description": "Barça defender leads an all-blaugrana top three at the 14th Catalan Football Stars Gala, with Lamine Yamal second and Eric Garcia third",
       "category": "Club",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 22 hrs ago",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4627091/cubarsi-named-best-catalan-player-of-the-202526-season",
@@ -6375,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "2026: Raphinha's year",
       "description": "Brazilian has established himself as a relentless goalscorer and an exemplary leader, ending 2026 in the best form of his career",
       "category": "First Team",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 21 Dec 26",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year",
@@ -6387,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "FC Barcelona to launch Barça theme on Alipay",
       "description": "The digital license agreement will last until the end of season 2026/27",
       "category": "Club",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 21 Dec 26",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4626867/fc-barcelona-to-launch-barca-theme-on-chinese-leading-digital-payment-platform-alipay",
@@ -6399,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Men’s and women’s open training sessions",
       "description": "Members have a 24-hour priority booking window from Monday for the men’s and women’s Christmas open training sessions, with proceeds going to paediatric palliative care",
       "category": "Club",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 21 Dec 26",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4625762/mens-and-womens-open-training-sessions",
@@ -6525,44 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/8a7a3964-d62a-4860-bdbd-4a1dbb4fab00/_MGA9068_1.jpg",
       "localImage": "assets/news/4625269.jpg"
-    },
-    {
-      "id": "4626306",
-      "title": "Xavi Espart and Pedri back after injury",
-      "description": "The defender and the midfielder both came on in the second half of the win over Real Sociedad",
-      "category": "First Team",
-      "relativeTime": "Published date 19 Dec 26",
-      "publishedDate": "2026-12-19",
-      "dateLabel": "December 19",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/30777fbb-7d89-45f2-94b1-a0a978a270de/DAG-073-_M7A9014.JPG",
-      "localImage": "assets/news/4626306.jpg"
-    },
-    {
-      "id": "4626191",
-      "title": "Barça 43-29 León: Team effort seals victory",
-      "description": "Blaugranes round off their home fixtures for 2026 with a convincing win and continue to rack up league points",
-      "category": "Handball",
-      "relativeTime": "Published date 19 Dec 26",
-      "publishedDate": "2026-12-19",
-      "dateLabel": "December 19",
-      "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4626191/barca-43-29-ademar-leon-team-effort-seals-victory",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/053d9343-1019-4b4b-9cad-1654965fc812/2026-12-19_FCBHANDBOLvsADEMAR_134.JPG",
-      "localImage": "assets/news/4626191.jpg"
-    },
-    {
-      "id": "4625710",
-      "title": "Two new faces in the squad",
-      "description": "Pedri and Xavi Espart both receive the medical all-clear and are called up for the last game of the year",
-      "category": "First Team",
-      "relativeTime": "Published date 19 Dec 26",
-      "publishedDate": "2026-12-19",
-      "dateLabel": "December 19",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/d4b7ab4f-befc-4f22-b72c-ad9723db9caf/_MGA8324.jpg",
-      "localImage": "assets/news/4625710.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-22T08:49:20.795Z",
+  "newsUpdatedAt": "2026-12-22T16:40:41.058Z",
   "archive": {}
 };
