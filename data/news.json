@@ -1,15 +1,27 @@
 {
-  "updatedAt": "2026-12-21T19:56:42.352Z",
+  "updatedAt": "2026-12-22T02:04:54.408Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "sourceName": "FC Barcelona Official Channel",
   "note": "资讯标题、摘要、分类、发布时间与图片均来自 FC Barcelona 官方新闻页；中文翻译为本站便于阅读所作。",
   "items": [
     {
+      "id": "4627096",
+      "title": "Joan Laporta: 'You are the present and, above all, the future of Barça'",
+      "description": "FC Barcelona president spent time with 650 athletes and coaches from the club’s youth teams",
+      "category": "Club",
+      "relativeTime": "Published date 6 hrs ago",
+      "publishedDate": "2026-12-21",
+      "dateLabel": "December 21",
+      "source": "https://www.fcbarcelona.com/en/club/news/4627096/joan-laporta-you-are-the-present-and-above-all-the-future-of-barca",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/744eed16-fb8d-49ec-b276-91c0c919c1dd/WhatsApp-Image-2026-12-21-at-20.54.45.jpeg",
+      "localImage": "assets/news/4627096.jpg"
+    },
+    {
       "id": "4627091",
       "title": "Cubarsí named best Catalan player",
       "description": "Barça defender leads an all-blaugrana top three at the 14th Catalan Football Stars Gala, with Lamine Yamal second and Eric Garcia third",
       "category": "Club",
-      "relativeTime": "Published date 1 hr ago",
+      "relativeTime": "Published date 7 hrs ago",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4627091/cubarsi-named-best-catalan-player-of-the-202526-season",
@@ -21,7 +33,7 @@
       "title": "2026: Raphinha's year",
       "description": "Brazilian has established himself as a relentless goalscorer and an exemplary leader, ending 2026 in the best form of his career",
       "category": "First Team",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year",
@@ -33,7 +45,7 @@
       "title": "FC Barcelona to launch Barça theme on Alipay",
       "description": "The digital license agreement will last until the end of season 2026/27",
       "category": "Club",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4626867/fc-barcelona-to-launch-barca-theme-on-chinese-leading-digital-payment-platform-alipay",
@@ -45,7 +57,7 @@
       "title": "Men’s and women’s open training sessions",
       "description": "Members have a 24-hour priority booking window from Monday for the men’s and women’s Christmas open training sessions, with proceeds going to paediatric palliative care",
       "category": "Club",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-21",
       "dateLabel": "December 21",
       "source": "https://www.fcbarcelona.com/en/club/news/4625762/mens-and-womens-open-training-sessions",
@@ -57,7 +69,7 @@
       "title": "Into the Copa quarterfinals (0-5)",
       "description": "Five goal showing at the Las Gaunas stadium to seal passage into the next round",
       "category": "Women",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 20 Dec 26",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4626619/logronyo-united-0-5-barca-into-the-copa-quarterfinals",
@@ -69,7 +81,7 @@
       "title": "Defeat at the Palau (4-5)",
       "description": "Visitors claim victory in an exciting game in which the blaugranes drew back level from 1-4 down",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 20 Dec 26",
       "publishedDate": "2026-12-20",
       "dateLabel": "December 20",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4626612/barca-4-5-pons-lleida-defeat-at-the-palau",
@@ -207,18 +219,6 @@
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/19/d4b7ab4f-befc-4f22-b72c-ad9723db9caf/_MGA8324.jpg",
       "localImage": "assets/news/4625710.jpg"
-    },
-    {
-      "id": "4625210",
-      "title": "PREVIEW | Barça v Real Sociedad",
-      "description": "Blaugranes looking to round off 2026 with a twelfth consecutive victory, which would set a new record under Hansi Flick",
-      "category": "First Team",
-      "relativeTime": "Published date 19 Dec 26",
-      "publishedDate": "2026-12-19",
-      "dateLabel": "December 19",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/17/d38f8f59-1794-4076-9e06-c261baf2e11d/_MGA3706.jpg",
-      "localImage": "assets/news/4625210.jpg"
     }
   ]
 }
