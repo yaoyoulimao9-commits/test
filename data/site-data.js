@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-23T09:04:25.009Z",
+  "generatedAt": "2026-12-23T16:32:48.979Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4627647",
+      "title": "Agreement to extend Marc Bernal's contract",
+      "description": "Player set to extend his ties to FC Barcelona until 30 June 2031",
+      "category": "First Team",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-23",
+      "dateLabel": "December 23",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/6adc4d00-0a5b-4104-ab04-1adb989b7605/photo_5863970217497664105_w.jpg",
+      "localImage": "assets/news/4627647.jpg"
+    },
+    {
       "id": "4627447",
       "title": "Caldes 1-4 Barça: Ending 2026 with a win",
       "description": "Excellent away win for the blaugranes to round off the year",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4627447/caldes-1-4-barca-ending-2026-with-a-win",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Villeurbanne 85-93 Barça: Proud comeback",
       "description": "Barça come from behind to beat ASVEL in Lyon and end a seven-game losing streak in the EuroLeague",
       "category": "Basketball",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4627439/asvel-villeurbanne-85-93-barca-proud-comeback",
@@ -6375,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Noia 1-3 Barça: Keeping pace in the league",
       "description": "The blaugranes take victory in a rearranged fixture and remain in second place in the league",
       "category": "Futsal",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4627448/noia-1-3-barca-keeping-pace-in-the-league",
@@ -6387,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Torrelavega 27-34 Barça: Perfect first half",
       "description": "Barça end 2026 with a perfect record in the first half of the league season",
       "category": "Handball",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4627441/torrelavega-27-34-fc-barcelona-perfect-first-half",
@@ -6399,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Patri 2029",
       "description": "Barça Femeni captain to extend her ties to the club by a further two years",
       "category": "Women",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 22 hrs ago",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627015/patri-guijarro-renews-until-2029",
@@ -6411,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Leading the league at the winter break bodes well",
       "description": "Barça leading the league at the winter break has led to title wins on 11 out of 14 occasions in the 21st century",
       "category": "First Team",
-      "relativeTime": "Published date 20 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well",
@@ -6423,7 +6435,7 @@ window.BARCA_DATA = {
       "title": "Barça Academy Querétaro supporting the community",
       "description": "Members of the academy gave out supplies and presents to those in need in the mountain areas around Querétaro",
       "category": "",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/news/4627313/barca-academy-queretaro-supporting-the-community",
@@ -6435,7 +6447,7 @@ window.BARCA_DATA = {
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
       "category": "Club",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4626576/calamocha-0-1-barca-atletic-industrious-victory-to-end-the-year",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/b181d95c-3096-49e5-9b66-719c14d969ec/WhatsApp-Image-2026-12-20-at-16.42.14.jpeg",
       "localImage": "assets/news/4626576.jpg"
-    },
-    {
-      "id": "4626519",
-      "title": "Barça 6-1 Wanapix: Win to round off 2026",
-      "description": "The Barça futsal team took victory in their final game of the year at the Palau Bluagrana",
-      "category": "Futsal",
-      "relativeTime": "Published date 20 Dec 26",
-      "publishedDate": "2026-12-20",
-      "dateLabel": "December 20",
-      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4626519/barca-6-1-wanapix-win-to-round-off-2026",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/b2b504f8-1769-4177-b909-dcd4bc3a0b5a/BARC-A_WANAPIX-49.jpg",
-      "localImage": "assets/news/4626519.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-23T09:04:25.009Z",
+  "newsUpdatedAt": "2026-12-23T16:32:48.979Z",
   "archive": {}
 };
