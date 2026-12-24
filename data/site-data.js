@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-23T21:32:45.111Z",
+  "generatedAt": "2026-12-24T01:52:26.223Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Agreement to extend Marc Bernal's contract",
       "description": "Player set to extend his ties to FC Barcelona until 30 June 2031",
       "category": "First Team",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-23",
       "dateLabel": "December 23",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Caldes 1-4 Barça: Ending 2026 with a win",
       "description": "Excellent away win for the blaugranes to round off the year",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4627447/caldes-1-4-barca-ending-2026-with-a-win",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Villeurbanne 85-93 Barça: Proud comeback",
       "description": "Barça come from behind to beat ASVEL in Lyon and end a seven-game losing streak in the EuroLeague",
       "category": "Basketball",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4627439/asvel-villeurbanne-85-93-barca-proud-comeback",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4626576.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-23T21:32:45.111Z",
+  "newsUpdatedAt": "2026-12-24T01:52:26.223Z",
   "archive": {}
 };

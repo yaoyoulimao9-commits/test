@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-23T21:32:45.106Z",
+  "updatedAt": "2026-12-24T01:52:26.214Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "Agreement to extend Marc Bernal's contract",
       "description": "Player set to extend his ties to FC Barcelona until 30 June 2031",
       "category": "First Team",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2026-12-23",
       "dateLabel": "December 23",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
@@ -19,7 +19,7 @@ window.BARCA_NEWS = {
       "title": "Caldes 1-4 Barça: Ending 2026 with a win",
       "description": "Excellent away win for the blaugranes to round off the year",
       "category": "Roller Hockey",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4627447/caldes-1-4-barca-ending-2026-with-a-win",
@@ -31,7 +31,7 @@ window.BARCA_NEWS = {
       "title": "Villeurbanne 85-93 Barça: Proud comeback",
       "description": "Barça come from behind to beat ASVEL in Lyon and end a seven-game losing streak in the EuroLeague",
       "category": "Basketball",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 22 Dec 26",
       "publishedDate": "2026-12-22",
       "dateLabel": "December 22",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4627439/asvel-villeurbanne-85-93-barca-proud-comeback",
