@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-24T08:45:01.496Z",
+  "generatedAt": "2026-12-24T16:25:28.828Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,16 +6347,52 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4627723",
+      "title": "Football the Patri and Rodri way",
+      "description": "Two midfield stars from Barça's men's and women's teams sit down for a chat in BARÇA MAGAZINE",
+      "category": "First Team",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-24",
+      "dateLabel": "December 24",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/acd69fa4-9294-4d78-ad12-495b91021035/rodri-patri1.jpg",
+      "localImage": "assets/news/4627723.jpg"
+    },
+    {
+      "id": "4627767",
+      "title": "Lamine Yamal: An unforgettable 2026",
+      "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
+      "category": "First Team",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-24",
+      "dateLabel": "December 24",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/02d9ff3a-1fd3-4ec0-9f78-5206b3ff24bb/_MGA8585_1.jpg",
+      "localImage": "assets/news/4627767.jpg"
+    },
+    {
       "id": "4627647",
       "title": "Agreement to extend Marc Bernal's contract",
       "description": "Player set to extend his ties to FC Barcelona until 30 June 2031",
       "category": "First Team",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 23 Dec 26",
       "publishedDate": "2026-12-23",
       "dateLabel": "December 23",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/6adc4d00-0a5b-4104-ab04-1adb989b7605/photo_5863970217497664105_w.jpg",
       "localImage": "assets/news/4627647.jpg"
+    },
+    {
+      "id": "4627471",
+      "title": "Even better year for Fermín",
+      "description": "Once again the Barça star's stats have improved, with 2026 bringing 18 goals and 21 assists",
+      "category": "First Team",
+      "relativeTime": "Published date 23 Dec 26",
+      "publishedDate": "2026-12-23",
+      "dateLabel": "December 23",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627471/even-better-year-for-fermin",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/ea9bd81c-6bc9-4f63-b584-1818cdf58ab9/_MGA8871.jpg",
+      "localImage": "assets/news/4627471.jpg"
     },
     {
       "id": "4627447",
@@ -6525,44 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4626619/logronyo-united-0-5-barca-into-the-copa-quarterfinals",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/298cf782-0aea-4055-b145-d4bdd1deb568/WhatsApp-Image-2026-12-20-at-22.13.13.jpeg",
       "localImage": "assets/news/4626619.jpg"
-    },
-    {
-      "id": "4626612",
-      "title": "Defeat at the Palau (4-5)",
-      "description": "Visitors claim victory in an exciting game in which the blaugranes drew back level from 1-4 down",
-      "category": "Roller Hockey",
-      "relativeTime": "Published date 20 Dec 26",
-      "publishedDate": "2026-12-20",
-      "dateLabel": "December 20",
-      "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4626612/barca-4-5-pons-lleida-defeat-at-the-palau",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/a1a13ffd-6fb5-469b-9830-24b83466cae9/2026-12-20-FCB-HOQUEI-LLEIDA-1341.jpg",
-      "localImage": "assets/news/4626612.jpg"
-    },
-    {
-      "id": "4626586",
-      "title": "Last-gasp defeat (92-91)",
-      "description": "Sekulić's side lose a very tight game that could have gone either way at the end",
-      "category": "Basketball",
-      "relativeTime": "Published date 20 Dec 26",
-      "publishedDate": "2026-12-20",
-      "dateLabel": "December 20",
-      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4626586/surne-bilbao-92-91-barca-last-gasp-defeat",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/d09b1c29-3a26-44c2-b831-fc7f4716da4e/sRS965244_J13-SBB-BAR-Firmar-acb-Photo-Aitor-Arrizabalaga.jpg",
-      "localImage": "assets/news/4626586.jpg"
-    },
-    {
-      "id": "4626576",
-      "title": "Industrious victory to end the year (0-1)",
-      "description": "A late Quer goal gives the blaugranes the win in this hard-fought match",
-      "category": "Barça Atlètic",
-      "relativeTime": "Published date 20 Dec 26",
-      "publishedDate": "2026-12-20",
-      "dateLabel": "December 20",
-      "source": "https://www.fcbarcelona.com/en/football/barca-b/news/4626576/calamocha-0-1-barca-atletic-industrious-victory-to-end-the-year",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/b181d95c-3096-49e5-9b66-719c14d969ec/WhatsApp-Image-2026-12-20-at-16.42.14.jpeg",
-      "localImage": "assets/news/4626576.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T08:45:01.496Z",
+  "newsUpdatedAt": "2026-12-24T16:25:28.828Z",
   "archive": {}
 };
