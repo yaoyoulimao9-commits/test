@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-24T01:52:26.223Z",
+  "generatedAt": "2026-12-24T08:45:01.496Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Agreement to extend Marc Bernal's contract",
       "description": "Player set to extend his ties to FC Barcelona until 30 June 2031",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-23",
       "dateLabel": "December 23",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4626576.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T01:52:26.223Z",
+  "newsUpdatedAt": "2026-12-24T08:45:01.496Z",
   "archive": {}
 };
