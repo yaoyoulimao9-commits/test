@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-24T16:25:28.824Z",
+  "updatedAt": "2026-12-24T21:29:59.958Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "Football the Patri and Rodri way",
       "description": "Two midfield stars from Barça's men's and women's teams sit down for a chat in BARÇA MAGAZINE",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
@@ -19,7 +19,7 @@ window.BARCA_NEWS = {
       "title": "Lamine Yamal: An unforgettable 2026",
       "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",

@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-24T16:25:28.828Z",
+  "generatedAt": "2026-12-24T21:29:59.961Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Football the Patri and Rodri way",
       "description": "Two midfield stars from Barça's men's and women's teams sit down for a chat in BARÇA MAGAZINE",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Lamine Yamal: An unforgettable 2026",
       "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4626619.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-24T16:25:28.828Z",
+  "newsUpdatedAt": "2026-12-24T21:29:59.961Z",
   "archive": {}
 };
