@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-25T16:30:20.355Z",
+  "updatedAt": "2026-12-25T21:34:57.427Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
       "category": "Club",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-25",
       "dateLabel": "December 25",
       "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
@@ -19,7 +19,7 @@ window.BARCA_NEWS = {
       "title": "Barça's 2026 in photos",
       "description": "A look back at the key blaugrana moments from a memorable year",
       "category": "Club",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-25",
       "dateLabel": "December 25",
       "source": "https://www.fcbarcelona.com/en/club/news/4623560/barcas-2026-in-26-photos",
