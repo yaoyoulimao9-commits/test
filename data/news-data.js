@@ -1,13 +1,25 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-25T01:46:09.193Z",
+  "updatedAt": "2026-12-25T08:55:58.826Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4627122",
+      "title": "Barçaland 2026 is here",
+      "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
+      "category": "Club",
+      "relativeTime": "Published date 10 Mins ago",
+      "publishedDate": "2026-12-25",
+      "dateLabel": "December 25",
+      "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/10/34b47812-341d-4f70-a016-6f2efe900fff/2612_Bar-aland_Web_Hero_3200x2000_01_ESP_A.jpg",
+      "localImage": "assets/news/4627122.jpg"
+    },
     {
       "id": "4627723",
       "title": "Football the Patri and Rodri way",
       "description": "Two midfield stars from Barça's men's and women's teams sit down for a chat in BARÇA MAGAZINE",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
@@ -19,7 +31,7 @@ window.BARCA_NEWS = {
       "title": "Lamine Yamal: An unforgettable 2026",
       "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",
@@ -133,18 +145,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/news/4627313/barca-academy-queretaro-supporting-the-community",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/0158b555-a775-4f9e-bbb3-ea70db45c552/1.jpeg",
       "localImage": "assets/news/4627313.jpg"
-    },
-    {
-      "id": "4627122",
-      "title": "Barçaland 2026 is here",
-      "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
-      "category": "Club",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/10/34b47812-341d-4f70-a016-6f2efe900fff/2612_Bar-aland_Web_Hero_3200x2000_01_ESP_A.jpg",
-      "localImage": "assets/news/4627122.jpg"
     },
     {
       "id": "4627096",

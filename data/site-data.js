@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-25T01:46:09.199Z",
+  "generatedAt": "2026-12-25T08:55:58.831Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4627122",
+      "title": "Barçaland 2026 is here",
+      "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
+      "category": "Club",
+      "relativeTime": "Published date 10 Mins ago",
+      "publishedDate": "2026-12-25",
+      "dateLabel": "December 25",
+      "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/10/34b47812-341d-4f70-a016-6f2efe900fff/2612_Bar-aland_Web_Hero_3200x2000_01_ESP_A.jpg",
+      "localImage": "assets/news/4627122.jpg"
+    },
+    {
       "id": "4627723",
       "title": "Football the Patri and Rodri way",
       "description": "Two midfield stars from Barça's men's and women's teams sit down for a chat in BARÇA MAGAZINE",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Lamine Yamal: An unforgettable 2026",
       "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",
@@ -6479,18 +6491,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4627313.jpg"
     },
     {
-      "id": "4627122",
-      "title": "Barçaland 2026 is here",
-      "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
-      "category": "Club",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/10/34b47812-341d-4f70-a016-6f2efe900fff/2612_Bar-aland_Web_Hero_3200x2000_01_ESP_A.jpg",
-      "localImage": "assets/news/4627122.jpg"
-    },
-    {
       "id": "4627096",
       "title": "Joan Laporta: 'You are the present and, above all, the future of Barça'",
       "description": "FC Barcelona president spent time with 650 athletes and coaches from the club’s youth teams",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4626619.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-25T01:46:09.199Z",
+  "newsUpdatedAt": "2026-12-25T08:55:58.831Z",
   "archive": {}
 };
