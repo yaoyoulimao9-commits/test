@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-25T08:55:58.831Z",
+  "generatedAt": "2026-12-25T16:30:20.406Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
       "category": "Club",
-      "relativeTime": "Published date 10 Mins ago",
+      "relativeTime": "Published date 7 hrs ago",
       "publishedDate": "2026-12-25",
       "dateLabel": "December 25",
       "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
@@ -6359,11 +6359,23 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4627122.jpg"
     },
     {
+      "id": "4623560",
+      "title": "Barça's 2026 in photos",
+      "description": "A look back at the key blaugrana moments from a memorable year",
+      "category": "Club",
+      "relativeTime": "Published date 8 hrs ago",
+      "publishedDate": "2026-12-25",
+      "dateLabel": "December 25",
+      "source": "https://www.fcbarcelona.com/en/club/news/4623560/barcas-2026-in-26-photos",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/11/646eb57b-30ed-4aa7-a512-f03623c822c4/01_11_01_Supercopa_Espanya_Marc_Graupera_VO260112A17462_-__MGA9986.jpg",
+      "localImage": "assets/news/4623560.jpg"
+    },
+    {
       "id": "4627723",
       "title": "Football the Patri and Rodri way",
       "description": "Two midfield stars from Barça's men's and women's teams sit down for a chat in BARÇA MAGAZINE",
       "category": "First Team",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 24 Dec 26",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
@@ -6375,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Lamine Yamal: An unforgettable 2026",
       "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
       "category": "First Team",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 24 Dec 26",
       "publishedDate": "2026-12-24",
       "dateLabel": "December 24",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/club/news/4625762/mens-and-womens-open-training-sessions",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/18/22cf133f-e153-4c62-bc0c-1a212fed2566/2612_Entrenament_Portes_Obertes_Web_Hero_3200x2000_01_CAT.jpg",
       "localImage": "assets/news/4625762.jpg"
-    },
-    {
-      "id": "4626619",
-      "title": "Into the Copa quarterfinals (0-5)",
-      "description": "Five goal showing at the Las Gaunas stadium to seal passage into the next round",
-      "category": "Women",
-      "relativeTime": "Published date 20 Dec 26",
-      "publishedDate": "2026-12-20",
-      "dateLabel": "December 20",
-      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4626619/logronyo-united-0-5-barca-into-the-copa-quarterfinals",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/20/298cf782-0aea-4055-b145-d4bdd1deb568/WhatsApp-Image-2026-12-20-at-22.13.13.jpeg",
-      "localImage": "assets/news/4626619.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-25T08:55:58.831Z",
+  "newsUpdatedAt": "2026-12-25T16:30:20.405Z",
   "archive": {}
 };
