@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-26T08:34:11.369Z",
+  "updatedAt": "2026-12-26T19:41:25.733Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
       "category": "Club",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 25 Dec 26",
       "publishedDate": "2026-12-25",
       "dateLabel": "December 25",
       "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
