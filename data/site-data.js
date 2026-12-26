@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-26T01:45:32.301Z",
+  "generatedAt": "2026-12-26T08:34:11.373Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
       "category": "Club",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-25",
       "dateLabel": "December 25",
       "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Barça's 2026 in photos",
       "description": "A look back at the key blaugrana moments from a memorable year",
       "category": "Club",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 25 Dec 26",
       "publishedDate": "2026-12-25",
       "dateLabel": "December 25",
       "source": "https://www.fcbarcelona.com/en/club/news/4623560/barcas-2026-in-26-photos",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4625762.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-26T01:45:32.301Z",
+  "newsUpdatedAt": "2026-12-26T08:34:11.373Z",
   "archive": {}
 };
