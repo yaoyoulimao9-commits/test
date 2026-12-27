@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-27T12:04:16.306Z",
+  "generatedAt": "2026-12-27T18:00:32.803Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Win over Man City voted best moment of December",
       "description": "Barça fans chose UCL win ahead of the other three options in a vote on the club's official mobile app",
       "category": "First Team",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 7 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4626867.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-27T12:04:16.306Z",
+  "newsUpdatedAt": "2026-12-27T18:00:32.803Z",
   "archive": {}
 };
