@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-26T19:41:25.733Z",
+  "updatedAt": "2026-12-27T05:33:37.821Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {

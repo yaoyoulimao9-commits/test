@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-26T19:41:25.736Z",
+  "generatedAt": "2026-12-27T05:33:37.825Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4625762.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-26T19:41:25.736Z",
+  "newsUpdatedAt": "2026-12-27T05:33:37.825Z",
   "archive": {}
 };
