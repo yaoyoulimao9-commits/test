@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-27T05:33:37.825Z",
+  "generatedAt": "2026-12-27T12:04:16.306Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,6 +6347,18 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4627583",
+      "title": "Win over Man City voted best moment of December",
+      "description": "Barça fans chose UCL win ahead of the other three options in a vote on the club's official mobile app",
+      "category": "First Team",
+      "relativeTime": "Published date 2 hrs ago",
+      "publishedDate": "2026-12-27",
+      "dateLabel": "December 27",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg",
+      "localImage": "assets/news/4627583.jpg"
+    },
+    {
       "id": "4627122",
       "title": "Barçaland 2026 is here",
       "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/club/news/4626867/fc-barcelona-to-launch-barca-theme-on-chinese-leading-digital-payment-platform-alipay",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/73e34194-2f3d-41fa-8896-d8b85740d13b/Alipay-FCB-KV-without-JL_FINAL.jpg",
       "localImage": "assets/news/4626867.jpg"
-    },
-    {
-      "id": "4625762",
-      "title": "Men’s and women’s open training sessions",
-      "description": "Members have a 24-hour priority booking window from Monday for the men’s and women’s Christmas open training sessions, with proceeds going to paediatric palliative care",
-      "category": "Club",
-      "relativeTime": "Published date 21 Dec 26",
-      "publishedDate": "2026-12-21",
-      "dateLabel": "December 21",
-      "source": "https://www.fcbarcelona.com/en/club/news/4625762/mens-and-womens-open-training-sessions",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/18/22cf133f-e153-4c62-bc0c-1a212fed2566/2612_Entrenament_Portes_Obertes_Web_Hero_3200x2000_01_CAT.jpg",
-      "localImage": "assets/news/4625762.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-27T05:33:37.825Z",
+  "newsUpdatedAt": "2026-12-27T12:04:16.306Z",
   "archive": {}
 };
