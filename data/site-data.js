@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-27T18:00:32.803Z",
+  "generatedAt": "2026-12-27T22:08:43.002Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4628495",
+      "title": "Barça 5-2 Inter: Play-off berth secured",
+      "description": "Javi Rodríguez's side beat their direct opponents to mathematically secure their place in the knockout stage",
+      "category": "Futsal",
+      "relativeTime": "Published date 3 hrs ago",
+      "publishedDate": "2026-12-27",
+      "dateLabel": "December 27",
+      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4628495/barca-5-2-inter-play-off-berth-secured",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/27/3589223f-db16-4969-9aea-53ff40652d01/DAG-131-_M7A1761.JPG",
+      "localImage": "assets/news/4628495.jpg"
+    },
+    {
       "id": "4627583",
       "title": "Win over Man City voted best moment of December",
       "description": "Barça fans chose UCL win ahead of the other three options in a vote on the club's official mobile app",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/a6ca2bdd-921f-4c5e-9874-931cfde6ffdc/_MGA8983.jpg",
       "localImage": "assets/news/4626947.jpg"
-    },
-    {
-      "id": "4626867",
-      "title": "FC Barcelona to launch Barça theme on Alipay",
-      "description": "The digital license agreement will last until the end of season 2026/27",
-      "category": "Club",
-      "relativeTime": "Published date 21 Dec 26",
-      "publishedDate": "2026-12-21",
-      "dateLabel": "December 21",
-      "source": "https://www.fcbarcelona.com/en/club/news/4626867/fc-barcelona-to-launch-barca-theme-on-chinese-leading-digital-payment-platform-alipay",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/73e34194-2f3d-41fa-8896-d8b85740d13b/Alipay-FCB-KV-without-JL_FINAL.jpg",
-      "localImage": "assets/news/4626867.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-27T18:00:32.803Z",
+  "newsUpdatedAt": "2026-12-27T22:08:43.002Z",
   "archive": {}
 };
