@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-27T22:08:43.002Z",
+  "generatedAt": "2026-12-28T02:21:54.756Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4628537",
+      "title": "Barça 89-107 Real Madrid: Clásico defeat",
+      "description": "Barça outplayed in the second half as the visitors take the honours",
+      "category": "Basketball",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-27",
+      "dateLabel": "December 27",
+      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4628537/barca-89-107-real-madrid-clasico-defeat",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/27/309bedb6-c315-40db-b320-78a9b90a8b73/EA028389.jpg",
+      "localImage": "assets/news/4628537.jpg"
+    },
+    {
       "id": "4628495",
       "title": "Barça 5-2 Inter: Play-off berth secured",
       "description": "Javi Rodríguez's side beat their direct opponents to mathematically secure their place in the knockout stage",
       "category": "Futsal",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 7 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4628495/barca-5-2-inter-play-off-berth-secured",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Win over Man City voted best moment of December",
       "description": "Barça fans chose UCL win ahead of the other three options in a vote on the club's official mobile app",
       "category": "First Team",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/club/news/4627091/cubarsi-named-best-catalan-player-of-the-202526-season",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/79b7a38e-4024-4dc3-946d-99c43fa46d13/_MGA7956.jpg",
       "localImage": "assets/news/4627091.jpg"
-    },
-    {
-      "id": "4626947",
-      "title": "2026: Raphinha's year",
-      "description": "Brazilian has established himself as a relentless goalscorer and an exemplary leader, ending 2026 in the best form of his career",
-      "category": "First Team",
-      "relativeTime": "Published date 21 Dec 26",
-      "publishedDate": "2026-12-21",
-      "dateLabel": "December 21",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/a6ca2bdd-921f-4c5e-9874-931cfde6ffdc/_MGA8983.jpg",
-      "localImage": "assets/news/4626947.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-27T22:08:43.002Z",
+  "newsUpdatedAt": "2026-12-28T02:21:54.756Z",
   "archive": {}
 };
