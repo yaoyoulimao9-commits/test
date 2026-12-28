@@ -1,13 +1,37 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-28T10:20:19.341Z",
+  "updatedAt": "2026-12-28T21:07:07.064Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4628802",
+      "title": "Culers winners at the Globe Soccer Awards",
+      "description": "Pau Cubarsí and Barça Femení also win prizes at the gala event celebrated at the Atlantis The Palm resort in Dubai, which was also the venue for the LaLiga awards / Photos: Globe Soccer Awards",
+      "category": "Club",
+      "relativeTime": "Published date 2 hrs ago",
+      "publishedDate": "2026-12-28",
+      "dateLabel": "December 28",
+      "source": "https://www.fcbarcelona.com/en/club/news/4628802/lamine-yamal-leads-the-way-for-fc-barcelona-at-the-globe-soccer-awards",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/28/153040b3-8984-4d3a-920a-06cfbf76d252/FF18847_a9e777af6175c4f09bec6d1fc224a58a-1-.jpg",
+      "localImage": "assets/news/4628802.jpg"
+    },
+    {
+      "id": "4628750",
+      "title": "History of derby dominance",
+      "description": "Barça kick off 2027 with a visit to the RCDE Stadium to face Espanyol this Saturday",
+      "category": "First Team",
+      "relativeTime": "Published date 10 hrs ago",
+      "publishedDate": "2026-12-28",
+      "dateLabel": "December 28",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/28/0082c959-aff6-4f29-81c3-825dd70eb452/_MGA6780.jpg",
+      "localImage": "assets/news/4628750.jpg"
+    },
     {
       "id": "4627615",
       "title": "Agreement to extend Esmee Brugts' contract until 2030",
       "description": "Dutch footballer extends her stay at the club for a further three seasons",
       "category": "Women",
-      "relativeTime": "Published date 19 Mins ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627615/agreement-to-extend-esmee-brugts-contract-until-2030",
@@ -19,7 +43,7 @@ window.BARCA_NEWS = {
       "title": "Barça 89-107 Real Madrid: Clásico defeat",
       "description": "Barça outplayed in the second half as the visitors take the honours",
       "category": "Basketball",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 22 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4628537/barca-89-107-real-madrid-clasico-defeat",
@@ -31,7 +55,7 @@ window.BARCA_NEWS = {
       "title": "Barça 5-2 Inter: Play-off berth secured",
       "description": "Javi Rodríguez's side beat their direct opponents to mathematically secure their place in the knockout stage",
       "category": "Futsal",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 27 Dec 26",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4628495/barca-5-2-inter-play-off-berth-secured",
@@ -193,30 +217,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/6ceae5c6-c7f9-4c8b-915f-ce8fd0f87e75/DAG-094-_M1A4247.JPG",
       "localImage": "assets/news/4627338.jpg"
-    },
-    {
-      "id": "4627313",
-      "title": "Barça Academy Querétaro supporting the community",
-      "description": "Members of the academy gave out supplies and presents to those in need in the mountain areas around Querétaro",
-      "category": "",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/news/4627313/barca-academy-queretaro-supporting-the-community",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/0158b555-a775-4f9e-bbb3-ea70db45c552/1.jpeg",
-      "localImage": "assets/news/4627313.jpg"
-    },
-    {
-      "id": "4627096",
-      "title": "Joan Laporta: 'You are the present and, above all, the future of Barça'",
-      "description": "FC Barcelona president spent time with 650 athletes and coaches from the club’s youth teams",
-      "category": "Club",
-      "relativeTime": "Published date 21 Dec 26",
-      "publishedDate": "2026-12-21",
-      "dateLabel": "December 21",
-      "source": "https://www.fcbarcelona.com/en/club/news/4627096/joan-laporta-you-are-the-present-and-above-all-the-future-of-barca",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/744eed16-fb8d-49ec-b276-91c0c919c1dd/WhatsApp-Image-2026-12-21-at-20.54.45.jpeg",
-      "localImage": "assets/news/4627096.jpg"
     }
   ]
 };
