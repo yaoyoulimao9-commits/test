@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-28T02:21:54.756Z",
+  "generatedAt": "2026-12-28T10:20:19.346Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4627615",
+      "title": "Agreement to extend Esmee Brugts' contract until 2030",
+      "description": "Dutch footballer extends her stay at the club for a further three seasons",
+      "category": "Women",
+      "relativeTime": "Published date 19 Mins ago",
+      "publishedDate": "2026-12-28",
+      "dateLabel": "December 28",
+      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627615/agreement-to-extend-esmee-brugts-contract-until-2030",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/22258261-d7c9-4fbb-bced-13110123d436/WEB-ContractRenewal_2030-ESMEE.jpg",
+      "localImage": "assets/news/4627615.jpg"
+    },
+    {
       "id": "4628537",
       "title": "Barça 89-107 Real Madrid: Clásico defeat",
       "description": "Barça outplayed in the second half as the visitors take the honours",
       "category": "Basketball",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4628537/barca-89-107-real-madrid-clasico-defeat",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Barça 5-2 Inter: Play-off berth secured",
       "description": "Javi Rodríguez's side beat their direct opponents to mathematically secure their place in the knockout stage",
       "category": "Futsal",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4628495/barca-5-2-inter-play-off-berth-secured",
@@ -6375,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Win over Man City voted best moment of December",
       "description": "Barça fans chose UCL win ahead of the other three options in a vote on the club's official mobile app",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 27 Dec 26",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/club/news/4627096/joan-laporta-you-are-the-present-and-above-all-the-future-of-barca",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/744eed16-fb8d-49ec-b276-91c0c919c1dd/WhatsApp-Image-2026-12-21-at-20.54.45.jpeg",
       "localImage": "assets/news/4627096.jpg"
-    },
-    {
-      "id": "4627091",
-      "title": "Cubarsí named best Catalan player",
-      "description": "Barça defender leads an all-blaugrana top three at the 14th Catalan Football Stars Gala, with Lamine Yamal second and Eric Garcia third",
-      "category": "Club",
-      "relativeTime": "Published date 21 Dec 26",
-      "publishedDate": "2026-12-21",
-      "dateLabel": "December 21",
-      "source": "https://www.fcbarcelona.com/en/club/news/4627091/cubarsi-named-best-catalan-player-of-the-202526-season",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/79b7a38e-4024-4dc3-946d-99c43fa46d13/_MGA7956.jpg",
-      "localImage": "assets/news/4627091.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-28T02:21:54.756Z",
+  "newsUpdatedAt": "2026-12-28T10:20:19.346Z",
   "archive": {}
 };
