@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-29T03:42:11.898Z",
+  "generatedAt": "2026-12-29T12:23:46.513Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Culers winners at the Globe Soccer Awards",
       "description": "Pau Cubarsí and Barça Femení also win prizes at the gala event celebrated at the Atlantis The Palm resort in Dubai, which was also the venue for the LaLiga awards / Photos: Globe Soccer Awards",
       "category": "Club",
-      "relativeTime": "Published date 9 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/club/news/4628802/lamine-yamal-leads-the-way-for-fc-barcelona-at-the-globe-soccer-awards",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "History of derby dominance",
       "description": "Barça kick off 2027 with a visit to the RCDE Stadium to face Espanyol this Saturday",
       "category": "First Team",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 28 Dec 26",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Agreement to extend Esmee Brugts' contract until 2030",
       "description": "Dutch footballer extends her stay at the club for a further three seasons",
       "category": "Women",
-      "relativeTime": "Published date 17 hrs ago",
+      "relativeTime": "Published date 28 Dec 26",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627615/agreement-to-extend-esmee-brugts-contract-until-2030",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4627338.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-29T03:42:11.898Z",
+  "newsUpdatedAt": "2026-12-29T12:23:46.513Z",
   "archive": {}
 };
