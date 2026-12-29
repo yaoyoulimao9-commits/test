@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-28T21:07:07.064Z",
+  "updatedAt": "2026-12-29T03:42:11.895Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "Culers winners at the Globe Soccer Awards",
       "description": "Pau Cubarsí and Barça Femení also win prizes at the gala event celebrated at the Atlantis The Palm resort in Dubai, which was also the venue for the LaLiga awards / Photos: Globe Soccer Awards",
       "category": "Club",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 9 hrs ago",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/club/news/4628802/lamine-yamal-leads-the-way-for-fc-barcelona-at-the-globe-soccer-awards",
@@ -19,7 +19,7 @@ window.BARCA_NEWS = {
       "title": "History of derby dominance",
       "description": "Barça kick off 2027 with a visit to the RCDE Stadium to face Espanyol this Saturday",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance",
@@ -31,7 +31,7 @@ window.BARCA_NEWS = {
       "title": "Agreement to extend Esmee Brugts' contract until 2030",
       "description": "Dutch footballer extends her stay at the club for a further three seasons",
       "category": "Women",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627615/agreement-to-extend-esmee-brugts-contract-until-2030",
@@ -43,7 +43,7 @@ window.BARCA_NEWS = {
       "title": "Barça 89-107 Real Madrid: Clásico defeat",
       "description": "Barça outplayed in the second half as the visitors take the honours",
       "category": "Basketball",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 27 Dec 26",
       "publishedDate": "2026-12-27",
       "dateLabel": "December 27",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4628537/barca-89-107-real-madrid-clasico-defeat",
