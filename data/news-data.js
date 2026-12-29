@@ -1,13 +1,37 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-29T12:23:46.510Z",
+  "updatedAt": "2026-12-29T20:27:35.239Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4629014",
+      "title": "More than a training session",
+      "description": "Lamine Yamal back in group training with FC Barcelona fans watching on and enjoying the special open doors session",
+      "category": "First Team",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-29",
+      "dateLabel": "December 29",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/29/71378e33-fa5b-4116-b46a-3001080eadce/_MGA9586.jpg",
+      "localImage": "assets/news/4629014.jpg"
+    },
+    {
+      "id": "4628759",
+      "title": "Solidarity takes centre stage at the Estadi Johan Cruyff",
+      "description": "The FC Barcelona men's first team has taken part in the traditional open training session in front of a stadium packed to capacity. All proceeds from ticket sales will go towards the Barça Foundation's Blaugrana Bracelet programme to promote paediatric palliative care in Catalonia.",
+      "category": "Club",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-29",
+      "dateLabel": "December 29",
+      "source": "https://www.fcbarcelona.com/en/club/news/4628759/solidarity-takes-centre-stage-at-the-estadi-johan-cruyff-during-the-blaugrana-bracelet-training-session",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/29/7261b63f-0332-4406-ba74-1983fe95acf4/_MGA9298.jpg",
+      "localImage": "assets/news/4628759.jpg"
+    },
     {
       "id": "4628802",
       "title": "Culers winners at the Globe Soccer Awards",
       "description": "Pau Cubarsí and Barça Femení also win prizes at the gala event celebrated at the Atlantis The Palm resort in Dubai, which was also the venue for the LaLiga awards / Photos: Globe Soccer Awards",
       "category": "Club",
-      "relativeTime": "Published date 18 hrs ago",
+      "relativeTime": "Published date 28 Dec 26",
       "publishedDate": "2026-12-28",
       "dateLabel": "December 28",
       "source": "https://www.fcbarcelona.com/en/club/news/4628802/lamine-yamal-leads-the-way-for-fc-barcelona-at-the-globe-soccer-awards",
@@ -193,30 +217,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4627441/torrelavega-27-34-fc-barcelona-perfect-first-half",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/e1999913-0508-4d3a-824e-873654a1071f/_PAL0644-Dani-Vazquez.JPG",
       "localImage": "assets/news/4627441.jpg"
-    },
-    {
-      "id": "4627015",
-      "title": "Patri 2029",
-      "description": "Barça Femeni captain to extend her ties to the club by a further two years",
-      "category": "Women",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627015/patri-guijarro-renews-until-2029",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/21/cb616f97-1633-4538-bfc2-2e976b9ad17e/WEB-ContractRenewal_2029-PATRI.jpg",
-      "localImage": "assets/news/4627015.jpg"
-    },
-    {
-      "id": "4627338",
-      "title": "Leading the league at the winter break bodes well",
-      "description": "Barça leading the league at the winter break has led to title wins on 11 out of 14 occasions in the 21st century",
-      "category": "First Team",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/6ceae5c6-c7f9-4c8b-915f-ce8fd0f87e75/DAG-094-_M1A4247.JPG",
-      "localImage": "assets/news/4627338.jpg"
     }
   ]
 };
