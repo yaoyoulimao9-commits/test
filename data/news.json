@@ -1,15 +1,39 @@
 {
-  "updatedAt": "2026-12-30T16:57:35.534Z",
+  "updatedAt": "2026-12-30T22:45:26.000Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "sourceName": "FC Barcelona Official Channel",
   "note": "资讯标题、摘要、分类、发布时间与图片均来自 FC Barcelona 官方新闻页；中文翻译为本站便于阅读所作。",
   "items": [
     {
+      "id": "4629496",
+      "title": "Catgas Energia 1-5 Barça: High five the the derby",
+      "description": "Opening Tournament and 2026 rounded off in style with a superb display in Santa Coloma de Gramenet",
+      "category": "Futsal",
+      "relativeTime": "Published date 1 hr ago",
+      "publishedDate": "2026-12-30",
+      "dateLabel": "December 30",
+      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4629496/catgas-energia-1-5-barca-high-five-the-the-derby",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/30/18ce6c49-a8cf-4ab9-8e6b-165fe45f4b54/DAG-088-_M7A5816.JPG",
+      "localImage": "assets/news/4629496.jpg"
+    },
+    {
+      "id": "4629502",
+      "title": "Anadolu Efes 101-75 Barça: Year ends with defeat",
+      "description": "Defeat away to the Turkish side in the opening game of the second half of the EuroLeague regular season",
+      "category": "Basketball",
+      "relativeTime": "Published date 3 hrs ago",
+      "publishedDate": "2026-12-30",
+      "dateLabel": "December 30",
+      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4629502/anadolu-efes-101-75-barca-year-ends-with-defeat",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/30/4c22aa02-d8c3-446f-ada6-8debf71ab759/CRONICA-BA-SQUET.jpg",
+      "localImage": "assets/news/4629502.jpg"
+    },
+    {
       "id": "4629432",
       "title": "Lamine Yamal trains with the group again",
       "description": "First team train on the Tito Vilanova Pitch in the penultimate session of the year ahead of the derby away to Espanyol",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629432/lamine-yamal-trains-with-the-group-again-as-all-eyes-are-on-the-derby",
@@ -21,7 +45,7 @@
       "title": "Spotify Camp Nou to be hyperconnected stadium",
       "description": "Stadium to become the only sports and entertainment venue in Europe with a capacity of around 105,000 and a multi-operator infrastructure where visitors can remain connected throughout their visit",
       "category": "Club",
-      "relativeTime": "Published date 6 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/club/news/4629407/spotify-camp-nou-to-be-a-hyperconnected-stadium-for-members-and-fans-with-5g-infrastructure",
@@ -33,7 +57,7 @@
       "title": "Barça Femení best 10 games from 2026",
       "description": "The team record a calendar year that will go down in history with four trophies and an excellent start to the current campaign",
       "category": "Women",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4617706/barca-femeni-best-10-games-from-2026",
@@ -45,7 +69,7 @@
       "title": "The best games of 2026",
       "description": "Barça bid farewell to a year of success, comebacks and great nights of football with a look back at some of their most memorable matches",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627674/the-best-games-of-2026",
@@ -57,7 +81,7 @@
       "title": "Centre stage at Catalan Football Stars Gala",
       "description": "As many as ten awards were presented to Barça players and coaches from the men's and women's teams at the former Estrella Damm brewery / Photos: FCF",
       "category": "Club",
-      "relativeTime": "Published date 20 hrs ago",
+      "relativeTime": "Published date 29 Dec 26",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4629015/fc-barcelona-takes-centre-stage-at-14th-catalan-football-stars-gala",
@@ -195,30 +219,6 @@
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/acd69fa4-9294-4d78-ad12-495b91021035/rodri-patri1.jpg",
       "localImage": "assets/news/4627723.jpg"
-    },
-    {
-      "id": "4627767",
-      "title": "Lamine Yamal: An unforgettable 2026",
-      "description": "The Catalan forward rounds off a spectacular year that includes trophies and some outrageous stats",
-      "category": "First Team",
-      "relativeTime": "Published date 24 Dec 26",
-      "publishedDate": "2026-12-24",
-      "dateLabel": "December 24",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/02d9ff3a-1fd3-4ec0-9f78-5206b3ff24bb/_MGA8585_1.jpg",
-      "localImage": "assets/news/4627767.jpg"
-    },
-    {
-      "id": "4627647",
-      "title": "Agreement to extend Marc Bernal's contract",
-      "description": "Player set to extend his ties to FC Barcelona until 30 June 2031",
-      "category": "First Team",
-      "relativeTime": "Published date 23 Dec 26",
-      "publishedDate": "2026-12-23",
-      "dateLabel": "December 23",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/6adc4d00-0a5b-4104-ab04-1adb989b7605/photo_5863970217497664105_w.jpg",
-      "localImage": "assets/news/4627647.jpg"
     }
   ]
 }
