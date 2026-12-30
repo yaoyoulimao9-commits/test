@@ -1,13 +1,61 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-30T08:39:19.409Z",
+  "updatedAt": "2026-12-30T16:57:35.534Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4629432",
+      "title": "Lamine Yamal trains with the group again",
+      "description": "First team train on the Tito Vilanova Pitch in the penultimate session of the year ahead of the derby away to Espanyol",
+      "category": "First Team",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2026-12-30",
+      "dateLabel": "December 30",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629432/lamine-yamal-trains-with-the-group-again-as-all-eyes-are-on-the-derby",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/30/34d6fe4d-04e1-4249-ae96-7fbad628fd72/WhatsApp-Image-2026-12-30-at-13.15.11-1-.jpeg",
+      "localImage": "assets/news/4629432.jpg"
+    },
+    {
+      "id": "4629407",
+      "title": "Spotify Camp Nou to be hyperconnected stadium",
+      "description": "Stadium to become the only sports and entertainment venue in Europe with a capacity of around 105,000 and a multi-operator infrastructure where visitors can remain connected throughout their visit",
+      "category": "Club",
+      "relativeTime": "Published date 6 hrs ago",
+      "publishedDate": "2026-12-30",
+      "dateLabel": "December 30",
+      "source": "https://www.fcbarcelona.com/en/club/news/4629407/spotify-camp-nou-to-be-a-hyperconnected-stadium-for-members-and-fans-with-5g-infrastructure",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/30/debf14a1-0f7c-40f3-bd15-90ad899b19a6/WhatsApp-Image-2026-12-29-at-17.30.49.jpeg",
+      "localImage": "assets/news/4629407.jpg"
+    },
+    {
+      "id": "4617706",
+      "title": "Barça Femení best 10 games from 2026",
+      "description": "The team record a calendar year that will go down in history with four trophies and an excellent start to the current campaign",
+      "category": "Women",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-30",
+      "dateLabel": "December 30",
+      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4617706/barca-femeni-best-10-games-from-2026",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/02/7e40c608-abfb-4d5f-b5a8-e71ae604e474/_GP27858.jpg",
+      "localImage": "assets/news/4617706.jpg"
+    },
+    {
+      "id": "4627674",
+      "title": "The best games of 2026",
+      "description": "Barça bid farewell to a year of success, comebacks and great nights of football with a look back at some of their most memorable matches",
+      "category": "First Team",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-30",
+      "dateLabel": "December 30",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627674/the-best-games-of-2026",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/73406c76-c71a-4911-9c29-993bbfa96cd2/_MGA6958.jpg",
+      "localImage": "assets/news/4627674.jpg"
+    },
     {
       "id": "4629015",
       "title": "Centre stage at Catalan Football Stars Gala",
       "description": "As many as ten awards were presented to Barça players and coaches from the men's and women's teams at the former Estrella Damm brewery / Photos: FCF",
       "category": "Club",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4629015/fc-barcelona-takes-centre-stage-at-14th-catalan-football-stars-gala",
@@ -19,7 +67,7 @@ window.BARCA_NEWS = {
       "title": "More than a training session",
       "description": "Lamine Yamal back in group training with FC Barcelona fans watching on and enjoying the special open doors session",
       "category": "First Team",
-      "relativeTime": "Published date 19 hrs ago",
+      "relativeTime": "Published date 29 Dec 26",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff",
@@ -31,7 +79,7 @@ window.BARCA_NEWS = {
       "title": "Solidarity takes centre stage at the Estadi Johan Cruyff",
       "description": "The FC Barcelona men's first team has taken part in the traditional open training session in front of a stadium packed to capacity. All proceeds from ticket sales will go towards the Barça Foundation's Blaugrana Wristband programme to promote paediatric palliative care in Catalonia.",
       "category": "Club",
-      "relativeTime": "Published date 19 hrs ago",
+      "relativeTime": "Published date 29 Dec 26",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4628759/solidarity-takes-centre-stage-at-the-estadi-johan-cruyff-during-the-blaugrana-wristband-training-session",
@@ -169,54 +217,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/6adc4d00-0a5b-4104-ab04-1adb989b7605/photo_5863970217497664105_w.jpg",
       "localImage": "assets/news/4627647.jpg"
-    },
-    {
-      "id": "4627471",
-      "title": "Even better year for Fermín",
-      "description": "Once again the Barça star's stats have improved, with 2026 bringing 18 goals and 21 assists",
-      "category": "First Team",
-      "relativeTime": "Published date 23 Dec 26",
-      "publishedDate": "2026-12-23",
-      "dateLabel": "December 23",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627471/even-better-year-for-fermin",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/ea9bd81c-6bc9-4f63-b584-1818cdf58ab9/_MGA8871.jpg",
-      "localImage": "assets/news/4627471.jpg"
-    },
-    {
-      "id": "4627447",
-      "title": "Caldes 1-4 Barça: Ending 2026 with a win",
-      "description": "Excellent away win for the blaugranes to round off the year",
-      "category": "Roller Hockey",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/roller-hockey/first-team/news/4627447/caldes-1-4-barca-ending-2026-with-a-win",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/b8bfa589-dc5f-42ec-bb91-feadeb16f12d/WhatsApp-Image-2026-12-22-at-21.37.51.jpeg",
-      "localImage": "assets/news/4627447.jpg"
-    },
-    {
-      "id": "4627439",
-      "title": "Villeurbanne 85-93 Barça: Proud comeback",
-      "description": "Barça come from behind to beat ASVEL in Lyon and end a seven-game losing streak in the EuroLeague",
-      "category": "Basketball",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4627439/asvel-villeurbanne-85-93-barca-proud-comeback",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/d1ffbb85-42ad-43bf-b245-8e5627fc94aa/2026_12_22_LDLC_ASVEL_Arthur_Viguier_3126_mNWZlPx9_20261222084606.jpg",
-      "localImage": "assets/news/4627439.jpg"
-    },
-    {
-      "id": "4627448",
-      "title": "Noia 1-3 Barça: Keeping pace in the league",
-      "description": "The blaugranes take victory in a rearranged fixture and remain in second place in the league",
-      "category": "Futsal",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4627448/noia-1-3-barca-keeping-pace-in-the-league",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/46bd0e5a-3997-41cd-9917-31c9c6a8ba01/WhatsApp-Image-2026-12-22-at-21.49.26.jpeg",
-      "localImage": "assets/news/4627448.jpg"
     }
   ]
 };
