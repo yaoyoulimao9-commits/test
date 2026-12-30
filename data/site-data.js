@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-30T01:35:19.145Z",
+  "generatedAt": "2026-12-30T08:39:19.413Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Centre stage at Catalan Football Stars Gala",
       "description": "As many as ten awards were presented to Barça players and coaches from the men's and women's teams at the former Estrella Damm brewery / Photos: FCF",
       "category": "Club",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4629015/fc-barcelona-takes-centre-stage-at-14th-catalan-football-stars-gala",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "More than a training session",
       "description": "Lamine Yamal back in group training with FC Barcelona fans watching on and enjoying the special open doors session",
       "category": "First Team",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Solidarity takes centre stage at the Estadi Johan Cruyff",
       "description": "The FC Barcelona men's first team has taken part in the traditional open training session in front of a stadium packed to capacity. All proceeds from ticket sales will go towards the Barça Foundation's Blaugrana Wristband programme to promote paediatric palliative care in Catalonia.",
       "category": "Club",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/club/news/4628759/solidarity-takes-centre-stage-at-the-estadi-johan-cruyff-during-the-blaugrana-wristband-training-session",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4627448.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-30T01:35:19.145Z",
+  "newsUpdatedAt": "2026-12-30T08:39:19.413Z",
   "archive": {}
 };
