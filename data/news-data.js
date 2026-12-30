@@ -1,13 +1,25 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-29T20:27:35.239Z",
+  "updatedAt": "2026-12-30T01:35:19.140Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
+    {
+      "id": "4629015",
+      "title": "Centre stage at Catalan Football Stars Gala",
+      "description": "As many as ten awards were presented to Barça players and coaches from the men's and women's teams at the former Estrella Damm brewery / Photos: FCF",
+      "category": "Club",
+      "relativeTime": "Published date 5 hrs ago",
+      "publishedDate": "2026-12-29",
+      "dateLabel": "December 29",
+      "source": "https://www.fcbarcelona.com/en/club/news/4629015/fc-barcelona-takes-centre-stage-at-14th-catalan-football-stars-gala",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/29/8e9c2173-c55d-45f6-9c91-7d1015094f93/GF26D29FCF.083.jpg",
+      "localImage": "assets/news/4629015.jpg"
+    },
     {
       "id": "4629014",
       "title": "More than a training session",
       "description": "Lamine Yamal back in group training with FC Barcelona fans watching on and enjoying the special open doors session",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff",
@@ -17,12 +29,12 @@ window.BARCA_NEWS = {
     {
       "id": "4628759",
       "title": "Solidarity takes centre stage at the Estadi Johan Cruyff",
-      "description": "The FC Barcelona men's first team has taken part in the traditional open training session in front of a stadium packed to capacity. All proceeds from ticket sales will go towards the Barça Foundation's Blaugrana Bracelet programme to promote paediatric palliative care in Catalonia.",
+      "description": "The FC Barcelona men's first team has taken part in the traditional open training session in front of a stadium packed to capacity. All proceeds from ticket sales will go towards the Barça Foundation's Blaugrana Wristband programme to promote paediatric palliative care in Catalonia.",
       "category": "Club",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 12 hrs ago",
       "publishedDate": "2026-12-29",
       "dateLabel": "December 29",
-      "source": "https://www.fcbarcelona.com/en/club/news/4628759/solidarity-takes-centre-stage-at-the-estadi-johan-cruyff-during-the-blaugrana-bracelet-training-session",
+      "source": "https://www.fcbarcelona.com/en/club/news/4628759/solidarity-takes-centre-stage-at-the-estadi-johan-cruyff-during-the-blaugrana-wristband-training-session",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/29/7261b63f-0332-4406-ba74-1983fe95acf4/_MGA9298.jpg",
       "localImage": "assets/news/4628759.jpg"
     },
@@ -205,18 +217,6 @@ window.BARCA_NEWS = {
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4627448/noia-1-3-barca-keeping-pace-in-the-league",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/46bd0e5a-3997-41cd-9917-31c9c6a8ba01/WhatsApp-Image-2026-12-22-at-21.49.26.jpeg",
       "localImage": "assets/news/4627448.jpg"
-    },
-    {
-      "id": "4627441",
-      "title": "Torrelavega 27-34 Barça: Perfect first half",
-      "description": "Barça end 2026 with a perfect record in the first half of the league season",
-      "category": "Handball",
-      "relativeTime": "Published date 22 Dec 26",
-      "publishedDate": "2026-12-22",
-      "dateLabel": "December 22",
-      "source": "https://www.fcbarcelona.com/en/handball/first-team/news/4627441/torrelavega-27-34-fc-barcelona-perfect-first-half",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/22/e1999913-0508-4d3a-824e-873654a1071f/_PAL0644-Dani-Vazquez.JPG",
-      "localImage": "assets/news/4627441.jpg"
     }
   ]
 };
