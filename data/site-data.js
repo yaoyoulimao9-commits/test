@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-30T22:45:26.003Z",
+  "generatedAt": "2026-12-31T03:40:07.607Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Catgas Energia 1-5 Barça: High five the the derby",
       "description": "Opening Tournament and 2026 rounded off in style with a superb display in Santa Coloma de Gramenet",
       "category": "Futsal",
-      "relativeTime": "Published date 1 hr ago",
+      "relativeTime": "Published date 5 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4629496/catgas-energia-1-5-barca-high-five-the-the-derby",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Anadolu Efes 101-75 Barça: Year ends with defeat",
       "description": "Defeat away to the Turkish side in the opening game of the second half of the EuroLeague regular season",
       "category": "Basketball",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 8 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4629502/anadolu-efes-101-75-barca-year-ends-with-defeat",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "Lamine Yamal trains with the group again",
       "description": "First team train on the Tito Vilanova Pitch in the penultimate session of the year ahead of the derby away to Espanyol",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629432/lamine-yamal-trains-with-the-group-again-as-all-eyes-are-on-the-derby",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "Spotify Camp Nou to be hyperconnected stadium",
       "description": "Stadium to become the only sports and entertainment venue in Europe with a capacity of around 105,000 and a multi-operator infrastructure where visitors can remain connected throughout their visit",
       "category": "Club",
-      "relativeTime": "Published date 12 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/club/news/4629407/spotify-camp-nou-to-be-a-hyperconnected-stadium-for-members-and-fans-with-5g-infrastructure",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Barça Femení best 10 games from 2026",
       "description": "The team record a calendar year that will go down in history with four trophies and an excellent start to the current campaign",
       "category": "Women",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4617706/barca-femeni-best-10-games-from-2026",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "The best games of 2026",
       "description": "Barça bid farewell to a year of success, comebacks and great nights of football with a look back at some of their most memorable matches",
       "category": "First Team",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 18 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627674/the-best-games-of-2026",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4627723.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-30T22:45:26.003Z",
+  "newsUpdatedAt": "2026-12-31T03:40:07.607Z",
   "archive": {}
 };
