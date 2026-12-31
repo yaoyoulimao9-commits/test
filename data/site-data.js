@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2026-12-31T12:12:18.865Z",
+  "generatedAt": "2026-12-31T20:11:56.003Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,23 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4629700",
+      "title": "A visitor on New Year's Eve",
+      "description": "Ronald Koeman popped by to watch the squad work out at the Ciutat Esportiva",
+      "category": "First Team",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2026-12-31",
+      "dateLabel": "December 31",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/31/b7ecce19-fe57-4b47-aad0-a09803492d8c/WhatsApp-Image-2026-12-31-at-13.11.21.jpeg",
+      "localImage": "assets/news/4629700.jpg"
+    },
+    {
       "id": "4629688",
       "title": "Olmo, busiest player of 2026",
       "description": "Between his commitments for Barça and the Spanish national team, the Catalan has made a total of 68 appearances",
       "category": "First Team",
-      "relativeTime": "Published date 2 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629688/olmo-fc-barcelonas-busiest-player-of-2026",
@@ -6363,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "When and where to watch the derby",
       "description": "International viewing guide to this weekend's fixture at the RCDE STadium, the blaugranes first game of 2027",
       "category": "First Team",
-      "relativeTime": "Published date 3 hrs ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628739/when-and-where-to-watch-rcd-espanyol-v-fc-barcelona",
@@ -6372,13 +6384,13 @@ window.BARCA_DATA = {
     },
     {
       "id": "4629496",
-      "title": "Catgas Energia 1-5 Barça: High five the the derby",
+      "title": "Catgas Energia 1-5 Barça: High five in the derby",
       "description": "Opening Tournament and 2026 rounded off in style with a superb display in Santa Coloma de Gramenet",
       "category": "Futsal",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 22 hrs ago",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
-      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4629496/catgas-energia-1-5-barca-high-five-the-the-derby",
+      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4629496/catgas-energia-1-5-barca-high-five-in-the-derby",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/30/18ce6c49-a8cf-4ab9-8e6b-165fe45f4b54/DAG-088-_M7A5816.JPG",
       "localImage": "assets/news/4629496.jpg"
     },
@@ -6387,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Anadolu Efes 101-75 Barça: Year ends with defeat",
       "description": "Defeat away to the Turkish side in the opening game of the second half of the EuroLeague regular season",
       "category": "Basketball",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 30 Dec 26",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4629502/anadolu-efes-101-75-barca-year-ends-with-defeat",
@@ -6399,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "Lamine Yamal trains with the group again",
       "description": "First team train on the Tito Vilanova Pitch in the penultimate session of the year ahead of the derby away to Espanyol",
       "category": "First Team",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 30 Dec 26",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629432/lamine-yamal-trains-with-the-group-again-as-all-eyes-are-on-the-derby",
@@ -6549,20 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg",
       "localImage": "assets/news/4627583.jpg"
-    },
-    {
-      "id": "4627122",
-      "title": "Barçaland 2026 is here",
-      "description": "Barça Museum and vicinity hosting a fun programme of festive activities for all the family from 22 December to 5 January",
-      "category": "Club",
-      "relativeTime": "Published date 25 Dec 26",
-      "publishedDate": "2026-12-25",
-      "dateLabel": "December 25",
-      "source": "https://www.fcbarcelona.com/en/club/news/4627122/barcaland-2026-is-here",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/10/34b47812-341d-4f70-a016-6f2efe900fff/2612_Bar-aland_Web_Hero_3200x2000_01_ESP_A.jpg",
-      "localImage": "assets/news/4627122.jpg"
     }
   ],
-  "newsUpdatedAt": "2026-12-31T12:12:18.865Z",
+  "newsUpdatedAt": "2026-12-31T20:11:56.003Z",
   "archive": {}
 };
