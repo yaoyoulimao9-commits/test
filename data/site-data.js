@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2027-01-01T09:40:01.926Z",
+  "generatedAt": "2027-01-01T18:08:37.570Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6347,11 +6347,71 @@ window.BARCA_DATA = {
   },
   "news": [
     {
+      "id": "4630064",
+      "title": "Paolo Galbiati: New basketball head coach",
+      "description": "Italian coach signs contract with the club until 2029 and will take charge of his first training session on Friday 1 January.",
+      "category": "Basketball",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2027-01-01",
+      "dateLabel": "January 01",
+      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4630064/paolo-galbiati-fc-barcelonas-new-basketball-head-coach",
+      "sourceImage": "",
+      "localImage": ""
+    },
+    {
+      "id": "4630063",
+      "title": "'Eric, Joan and Lamine are available'",
+      "description": "Coach highlights team's determination to get 2027 off to a good start",
+      "category": "First Team",
+      "relativeTime": "Published date 4 hrs ago",
+      "publishedDate": "2027-01-01",
+      "dateLabel": "January 01",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4630063/hansi-flick-eric-joan-and-lamine-yamal-are-available-for-the-derby",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2027/01/01/15ec5336-e1b7-410c-bb92-3df8879e268d/_MGA0572.jpg",
+      "localImage": "assets/news/4630063.jpg"
+    },
+    {
+      "id": "4629976",
+      "title": "First training session of the year",
+      "description": "Hansi Flick's side have kicked off 2027 with a training session ahead of the game away to Espanyol",
+      "category": "First Team",
+      "relativeTime": "Published date 5 hrs ago",
+      "publishedDate": "2027-01-01",
+      "dateLabel": "January 01",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629976/first-training-session-of-the-year-with-the-derby-on-the-horizon",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2027/01/01/72361baf-ce2d-4773-aa4e-2965ddbb548d/WhatsApp-Image-2027-01-01-at-13.45.08-3-.jpeg",
+      "localImage": "assets/news/4629976.jpg"
+    },
+    {
+      "id": "4629980",
+      "title": "Sekulic no longer head coach",
+      "description": "The Slovenian will not continue in charge of Barça after overseeing 39 games",
+      "category": "Basketball",
+      "relativeTime": "Published date 7 hrs ago",
+      "publishedDate": "2027-01-01",
+      "dateLabel": "January 01",
+      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4629980/aleksander-sekulic-no-longer-barca-head-coach",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2027/01/01/26c5de7b-0e09-4dfc-8357-ce35c7486370/3200X2000-comiat-Sekulic-copia.jpg",
+      "localImage": "assets/news/4629980.jpg"
+    },
+    {
+      "id": "4628752",
+      "title": "A demanding January ahead",
+      "description": "Barça kick off the new year with eight games in January 2027",
+      "category": "First Team",
+      "relativeTime": "Published date 8 hrs ago",
+      "publishedDate": "2027-01-01",
+      "dateLabel": "January 01",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2027/01/01/dad2af52-e0de-4481-8331-dca221c10b1f/_MGA9086_1.jpg",
+      "localImage": "assets/news/4628752.jpg"
+    },
+    {
       "id": "4629700",
       "title": "A visitor on New Year's Eve",
       "description": "Ronald Koeman popped by to watch the squad work out at the Ciutat Esportiva",
       "category": "First Team",
-      "relativeTime": "Published date 21 hrs ago",
+      "relativeTime": "Published date 31 Dec 26",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026",
@@ -6363,7 +6423,7 @@ window.BARCA_DATA = {
       "title": "Olmo, busiest player of 2026",
       "description": "Between his commitments for Barça and the Spanish national team, the Catalan has made a total of 68 appearances",
       "category": "First Team",
-      "relativeTime": "Published date 23 hrs ago",
+      "relativeTime": "Published date 31 Dec 26",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629688/olmo-fc-barcelonas-busiest-player-of-2026",
@@ -6501,68 +6561,8 @@ window.BARCA_DATA = {
       "source": "https://www.fcbarcelona.com/en/club/news/4628802/lamine-yamal-leads-the-way-for-fc-barcelona-at-the-globe-soccer-awards",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/28/153040b3-8984-4d3a-920a-06cfbf76d252/FF18847_a9e777af6175c4f09bec6d1fc224a58a-1-.jpg",
       "localImage": "assets/news/4628802.jpg"
-    },
-    {
-      "id": "4628750",
-      "title": "History of derby dominance",
-      "description": "Barça kick off 2027 with a visit to the RCDE Stadium to face Espanyol this Saturday",
-      "category": "First Team",
-      "relativeTime": "Published date 28 Dec 26",
-      "publishedDate": "2026-12-28",
-      "dateLabel": "December 28",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/28/0082c959-aff6-4f29-81c3-825dd70eb452/_MGA6780.jpg",
-      "localImage": "assets/news/4628750.jpg"
-    },
-    {
-      "id": "4627615",
-      "title": "Agreement to extend Esmee Brugts' contract until 2030",
-      "description": "Dutch footballer extends her stay at the club for a further three seasons",
-      "category": "Women",
-      "relativeTime": "Published date 28 Dec 26",
-      "publishedDate": "2026-12-28",
-      "dateLabel": "December 28",
-      "source": "https://www.fcbarcelona.com/en/football/womens-football/news/4627615/agreement-to-extend-esmee-brugts-contract-until-2030",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/22258261-d7c9-4fbb-bced-13110123d436/WEB-ContractRenewal_2030-ESMEE.jpg",
-      "localImage": "assets/news/4627615.jpg"
-    },
-    {
-      "id": "4628537",
-      "title": "Barça 89-107 Real Madrid: Clásico defeat",
-      "description": "Barça outplayed in the second half as the visitors take the honours",
-      "category": "Basketball",
-      "relativeTime": "Published date 27 Dec 26",
-      "publishedDate": "2026-12-27",
-      "dateLabel": "December 27",
-      "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4628537/barca-89-107-real-madrid-clasico-defeat",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/27/309bedb6-c315-40db-b320-78a9b90a8b73/EA028389.jpg",
-      "localImage": "assets/news/4628537.jpg"
-    },
-    {
-      "id": "4628495",
-      "title": "Barça 5-2 Inter: Play-off berth secured",
-      "description": "Javi Rodríguez's side beat their direct opponents to mathematically secure their place in the knockout stage",
-      "category": "Futsal",
-      "relativeTime": "Published date 27 Dec 26",
-      "publishedDate": "2026-12-27",
-      "dateLabel": "December 27",
-      "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4628495/barca-5-2-inter-play-off-berth-secured",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/27/3589223f-db16-4969-9aea-53ff40652d01/DAG-131-_M7A1761.JPG",
-      "localImage": "assets/news/4628495.jpg"
-    },
-    {
-      "id": "4627583",
-      "title": "Win over Man City voted best moment of December",
-      "description": "Barça fans chose UCL win ahead of the other three options in a vote on the club's official mobile app",
-      "category": "First Team",
-      "relativeTime": "Published date 27 Dec 26",
-      "publishedDate": "2026-12-27",
-      "dateLabel": "December 27",
-      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg",
-      "localImage": "assets/news/4627583.jpg"
     }
   ],
-  "newsUpdatedAt": "2027-01-01T09:40:01.926Z",
+  "newsUpdatedAt": "2027-01-01T18:08:37.570Z",
   "archive": {}
 };
