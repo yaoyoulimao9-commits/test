@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2027-01-01T01:38:22.648Z",
+  "generatedAt": "2027-01-01T09:40:01.926Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "A visitor on New Year's Eve",
       "description": "Ronald Koeman popped by to watch the squad work out at the Ciutat Esportiva",
       "category": "First Team",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 21 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Olmo, busiest player of 2026",
       "description": "Between his commitments for Barça and the Spanish national team, the Catalan has made a total of 68 appearances",
       "category": "First Team",
-      "relativeTime": "Published date 15 hrs ago",
+      "relativeTime": "Published date 23 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629688/olmo-fc-barcelonas-busiest-player-of-2026",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "When and where to watch the derby",
       "description": "International viewing guide to this weekend's fixture at the RCDE STadium, the blaugranes first game of 2027",
       "category": "First Team",
-      "relativeTime": "Published date 16 hrs ago",
+      "relativeTime": "Published date 31 Dec 26",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628739/when-and-where-to-watch-rcd-espanyol-v-fc-barcelona",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4627583.jpg"
     }
   ],
-  "newsUpdatedAt": "2027-01-01T01:38:22.648Z",
+  "newsUpdatedAt": "2027-01-01T09:40:01.926Z",
   "archive": {}
 };
