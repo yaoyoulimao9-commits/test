@@ -1,5 +1,5 @@
 window.BARCA_NEWS = {
-  "updatedAt": "2026-12-31T20:11:55.998Z",
+  "updatedAt": "2027-01-01T01:38:22.644Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "items": [
     {
@@ -7,7 +7,7 @@ window.BARCA_NEWS = {
       "title": "A visitor on New Year's Eve",
       "description": "Ronald Koeman popped by to watch the squad work out at the Ciutat Esportiva",
       "category": "First Team",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026",
@@ -19,7 +19,7 @@ window.BARCA_NEWS = {
       "title": "Olmo, busiest player of 2026",
       "description": "Between his commitments for Barça and the Spanish national team, the Catalan has made a total of 68 appearances",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 15 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629688/olmo-fc-barcelonas-busiest-player-of-2026",
@@ -31,7 +31,7 @@ window.BARCA_NEWS = {
       "title": "When and where to watch the derby",
       "description": "International viewing guide to this weekend's fixture at the RCDE STadium, the blaugranes first game of 2027",
       "category": "First Team",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2026-12-31",
       "dateLabel": "December 31",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628739/when-and-where-to-watch-rcd-espanyol-v-fc-barcelona",
@@ -43,7 +43,7 @@ window.BARCA_NEWS = {
       "title": "Catgas Energia 1-5 Barça: High five in the derby",
       "description": "Opening Tournament and 2026 rounded off in style with a superb display in Santa Coloma de Gramenet",
       "category": "Futsal",
-      "relativeTime": "Published date 22 hrs ago",
+      "relativeTime": "Published date 30 Dec 26",
       "publishedDate": "2026-12-30",
       "dateLabel": "December 30",
       "source": "https://www.fcbarcelona.com/en/futsal/first-team/news/4629496/catgas-energia-1-5-barca-high-five-in-the-derby",
