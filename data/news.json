@@ -1,27 +1,39 @@
 {
-  "updatedAt": "2027-01-01T18:08:37.568Z",
+  "updatedAt": "2027-01-02T00:06:58.195Z",
   "source": "https://www.fcbarcelona.com/en/news/",
   "sourceName": "FC Barcelona Official Channel",
   "note": "资讯标题、摘要、分类、发布时间与图片均来自 FC Barcelona 官方新闻页；中文翻译为本站便于阅读所作。",
   "items": [
     {
+      "id": "4629977",
+      "title": "Meeting between Flick and Sarabia",
+      "description": "Two coaches met at the RCDE Stadium, the venue for the derby that will kick off 2027",
+      "category": "First Team",
+      "relativeTime": "Published date 8 hrs ago",
+      "publishedDate": "2027-01-01",
+      "dateLabel": "January 01",
+      "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629977/meeting-between-flick-and-sarabia",
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2027/01/01/f22c9f85-fb4a-422c-9632-3057a69e92db/WhatsApp-Image-2027-01-01-at-16.33.36-4-.jpeg",
+      "localImage": "assets/news/4629977.jpg"
+    },
+    {
       "id": "4630064",
       "title": "Paolo Galbiati: New basketball head coach",
       "description": "Italian coach signs contract with the club until 2029 and will take charge of his first training session on Friday 1 January.",
       "category": "Basketball",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4630064/paolo-galbiati-fc-barcelonas-new-basketball-head-coach",
-      "sourceImage": "",
-      "localImage": ""
+      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2027/01/01/e6432af9-988b-400a-839a-63bd1d4c1d1a/Paolo-Galbiati-s-el-nou-entrenador-del-Bar-a-de-b-squet.jpg",
+      "localImage": "assets/news/4630064.jpg"
     },
     {
       "id": "4630063",
       "title": "'Eric, Joan and Lamine are available'",
       "description": "Coach highlights team's determination to get 2027 off to a good start",
       "category": "First Team",
-      "relativeTime": "Published date 4 hrs ago",
+      "relativeTime": "Published date 10 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4630063/hansi-flick-eric-joan-and-lamine-yamal-are-available-for-the-derby",
@@ -33,7 +45,7 @@
       "title": "First training session of the year",
       "description": "Hansi Flick's side have kicked off 2027 with a training session ahead of the game away to Espanyol",
       "category": "First Team",
-      "relativeTime": "Published date 5 hrs ago",
+      "relativeTime": "Published date 11 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629976/first-training-session-of-the-year-with-the-derby-on-the-horizon",
@@ -45,7 +57,7 @@
       "title": "Sekulic no longer head coach",
       "description": "The Slovenian will not continue in charge of Barça after overseeing 39 games",
       "category": "Basketball",
-      "relativeTime": "Published date 7 hrs ago",
+      "relativeTime": "Published date 13 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4629980/aleksander-sekulic-no-longer-barca-head-coach",
@@ -57,7 +69,7 @@
       "title": "A demanding January ahead",
       "description": "Barça kick off the new year with eight games in January 2027",
       "category": "First Team",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead",
@@ -207,18 +219,6 @@
       "source": "https://www.fcbarcelona.com/en/club/news/4628759/solidarity-takes-centre-stage-at-the-estadi-johan-cruyff-during-the-blaugrana-wristband-training-session",
       "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/29/7261b63f-0332-4406-ba74-1983fe95acf4/_MGA9298.jpg",
       "localImage": "assets/news/4628759.jpg"
-    },
-    {
-      "id": "4628802",
-      "title": "Culers winners at the Globe Soccer Awards",
-      "description": "Pau Cubarsí and Barça Femení also win prizes at the gala event celebrated at the Atlantis The Palm resort in Dubai, which was also the venue for the LaLiga awards / Photos: Globe Soccer Awards",
-      "category": "Club",
-      "relativeTime": "Published date 28 Dec 26",
-      "publishedDate": "2026-12-28",
-      "dateLabel": "December 28",
-      "source": "https://www.fcbarcelona.com/en/club/news/4628802/lamine-yamal-leads-the-way-for-fc-barcelona-at-the-globe-soccer-awards",
-      "sourceImage": "https://www.fcbarcelona.com/photo-resources/2026/12/28/153040b3-8984-4d3a-920a-06cfbf76d252/FF18847_a9e777af6175c4f09bec6d1fc224a58a-1-.jpg",
-      "localImage": "assets/news/4628802.jpg"
     }
   ]
 }
