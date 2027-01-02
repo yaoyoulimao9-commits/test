@@ -1,5 +1,5 @@
 window.BARCA_DATA = {
-  "generatedAt": "2027-01-02T00:06:58.200Z",
+  "generatedAt": "2027-01-02T06:10:55.607Z",
   "coverage": "2021/22—2025/26：西甲、欧冠/欧联杯与公开源中可用的国王杯比赛。",
   "matches": [
     {
@@ -6351,7 +6351,7 @@ window.BARCA_DATA = {
       "title": "Meeting between Flick and Sarabia",
       "description": "Two coaches met at the RCDE Stadium, the venue for the derby that will kick off 2027",
       "category": "First Team",
-      "relativeTime": "Published date 8 hrs ago",
+      "relativeTime": "Published date 14 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629977/meeting-between-flick-and-sarabia",
@@ -6363,7 +6363,7 @@ window.BARCA_DATA = {
       "title": "Paolo Galbiati: New basketball head coach",
       "description": "Italian coach signs contract with the club until 2029 and will take charge of his first training session on Friday 1 January.",
       "category": "Basketball",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4630064/paolo-galbiati-fc-barcelonas-new-basketball-head-coach",
@@ -6375,7 +6375,7 @@ window.BARCA_DATA = {
       "title": "'Eric, Joan and Lamine are available'",
       "description": "Coach highlights team's determination to get 2027 off to a good start",
       "category": "First Team",
-      "relativeTime": "Published date 10 hrs ago",
+      "relativeTime": "Published date 16 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4630063/hansi-flick-eric-joan-and-lamine-yamal-are-available-for-the-derby",
@@ -6387,7 +6387,7 @@ window.BARCA_DATA = {
       "title": "First training session of the year",
       "description": "Hansi Flick's side have kicked off 2027 with a training session ahead of the game away to Espanyol",
       "category": "First Team",
-      "relativeTime": "Published date 11 hrs ago",
+      "relativeTime": "Published date 17 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4629976/first-training-session-of-the-year-with-the-derby-on-the-horizon",
@@ -6399,7 +6399,7 @@ window.BARCA_DATA = {
       "title": "Sekulic no longer head coach",
       "description": "The Slovenian will not continue in charge of Barça after overseeing 39 games",
       "category": "Basketball",
-      "relativeTime": "Published date 13 hrs ago",
+      "relativeTime": "Published date 19 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/basketball/first-team/news/4629980/aleksander-sekulic-no-longer-barca-head-coach",
@@ -6411,7 +6411,7 @@ window.BARCA_DATA = {
       "title": "A demanding January ahead",
       "description": "Barça kick off the new year with eight games in January 2027",
       "category": "First Team",
-      "relativeTime": "Published date 14 hrs ago",
+      "relativeTime": "Published date 20 hrs ago",
       "publishedDate": "2027-01-01",
       "dateLabel": "January 01",
       "source": "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead",
@@ -6563,6 +6563,6 @@ window.BARCA_DATA = {
       "localImage": "assets/news/4628759.jpg"
     }
   ],
-  "newsUpdatedAt": "2027-01-02T00:06:58.200Z",
+  "newsUpdatedAt": "2027-01-02T06:10:55.607Z",
   "archive": {}
 };
